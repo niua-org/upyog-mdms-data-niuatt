@@ -31760,6 +31760,17 @@
 		"serviceCode": "adv-services",
 		"code": "null",
 		"path": ""	
-	}
+	},
+	{
+      "id": 4841,
+      "name": "Detail Search street vending application",
+      "url": "/sv-services/street-vending/_detailsearch",
+      "displayName": "Detail Search street vending Application",
+      "orderNumber": 1,
+      "enabled": false,
+      "serviceCode": "sv-services",
+      "code": "null",
+      "path": ""
+    }
   ]
 }

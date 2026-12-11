@@ -39860,6 +39860,30 @@
 		"actionid": 4840,
 		"actioncode": "",
 		"tenantId": "pg"
-	}
+	},
+	{
+      "rolecode": "SVCEMP",
+      "actionid": 4841,
+      "actioncode": "",
+      "tenantId": "pg"
+    },
+    {
+      "rolecode": "CITIZEN",
+      "actionid": 4841,
+      "actioncode": "",
+      "tenantId": "pg"
+    },
+    {
+      "rolecode": "TVCEMPLOYEE",
+      "actionid": 4841,
+      "actioncode": "",
+      "tenantId": "pg"
+    },
+    {
+      "rolecode": "INSPECTIONOFFICER",
+      "actionid": 4841,
+      "actioncode": "",
+      "tenantId": "pg"
+    }
   ]
 }
