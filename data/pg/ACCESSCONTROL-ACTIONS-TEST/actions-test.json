@@ -15782,6 +15782,17 @@
       "path": ""
     },
     {
+      "id": 10010,
+      "name": "Detail Search Pet registration application",
+      "url": "/pet-services/pet-registration/_detailsearch",
+      "displayName": "Detail Search Pet Application",
+      "orderNumber": 3,
+      "enabled": false,
+      "serviceCode": "pet-services",
+      "code": "null",
+      "path": ""
+    },
+    {
       "id": 2611,
       "name": "PTR_CREATE_PET_APPLICATION",
       "url": "digit-ui-card",
