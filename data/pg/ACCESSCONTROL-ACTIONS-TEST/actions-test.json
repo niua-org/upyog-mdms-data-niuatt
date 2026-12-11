@@ -31760,6 +31760,17 @@
 		"serviceCode": "adv-services",
 		"code": "null",
 		"path": ""	
+	},
+	{
+		"id": 4841,
+		"name": "Community Hall Booking Detail Search",
+		"url": "/chb-services/booking/v1/_detailsearch",
+		"displayName": "Community Hall Booking Detail Search",
+		"orderNumber": 3,
+		"enabled": false,
+		"serviceCode": "chb-services",
+		"code": "null",
+		"path": ""
 	}
   ]
 }
