@@ -39992,6 +39992,30 @@
         "actionid": 4750,
         "actioncode": "",
         "tenantId": "pg"
+    },
+    {
+      "rolecode": "CITIZEN",
+      "actionid": 4851,
+      "actioncode": "",
+      "tenantId": "pg"
+    },
+    {
+      "rolecode": "WT_CEMP",
+      "actionid": 4851,
+      "actioncode": "",
+      "tenantId": "pg"
+    },
+    {
+      "rolecode": "CITIZEN",
+      "actionid": 4852,
+      "actioncode": "",
+      "tenantId": "pg"
+    },
+    {
+      "rolecode": "MT_CEMP",
+      "actionid": 4852,
+      "actioncode": "",
+      "tenantId": "pg"
     }
   ]
 }

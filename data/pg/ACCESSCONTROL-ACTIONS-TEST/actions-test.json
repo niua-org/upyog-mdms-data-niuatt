@@ -31830,6 +31830,28 @@
       "serviceCode": "garbage-service",
       "code": "null",
       "path": ""
+    },
+    {
+      "id": 4851,
+      "name": "Detail Search Water Tanker application",
+      "url": "/request-service/water-tanker/v1/_detailsearch",
+      "displayName": "Detail Search Water Tanker application",
+      "orderNumber": 2,
+      "enabled": false,
+      "serviceCode": "request-service",
+      "code": "null",
+      "path": ""
+    },
+    {
+      "id": 4852,
+      "name": "Detail Search Mobile Toilet application",
+      "url": "/request-service/mobile-toilet/v1/_detailsearch",
+      "displayName": "Detail Search Mobile Toilet application",
+      "orderNumber": 5,
+      "enabled": false,
+      "serviceCode": "request-service",
+      "code": "null",
+      "path": ""
     }
   ]
 }
