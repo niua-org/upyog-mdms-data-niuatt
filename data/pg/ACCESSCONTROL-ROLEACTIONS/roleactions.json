@@ -27753,6 +27753,12 @@
       "tenantId": "pg"
     },
     {
+      "rolecode": "PTR_CEMP",
+      "actionid": 10010,
+      "actioncode": "",
+      "tenantId": "pg"
+    },
+    {
       "rolecode": "CITIZEN",
       "actionid": 2608,
       "actioncode": "",
@@ -27771,6 +27777,12 @@
       "tenantId": "pg"
     },
     {
+      "rolecode": "CITIZEN",
+      "actionid": 10010,
+      "actioncode": "",
+      "tenantId": "pg"
+    },
+    {
       "rolecode": "PTR_VERIFIER",
       "actionid": 2609,
       "actioncode": "",
@@ -27783,6 +27795,12 @@
       "tenantId": "pg"
     },
     {
+      "rolecode": "PTR_VERIFIER",
+      "actionid": 10010,
+      "actioncode": "",
+      "tenantId": "pg"
+    },
+    {
       "rolecode": "PTR_APPROVER",
       "actionid": 2609,
       "actioncode": "",
@@ -27791,6 +27809,12 @@
     {
       "rolecode": "PTR_APPROVER",
       "actionid": 2610,
+      "actioncode": "",
+      "tenantId": "pg"
+    },
+    {
+      "rolecode": "PTR_APPROVER",
+      "actionid": 10010,
       "actioncode": "",
       "tenantId": "pg"
     },
