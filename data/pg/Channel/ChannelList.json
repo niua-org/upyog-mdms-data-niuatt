@@ -1591,6 +1591,36 @@
         "EMAIL",
         "EVENT"
       ]
+    },
+    {
+      "businessService": "family-service",
+      "module": "family-service",
+      "action": "APPLY",
+      "channelNames": [
+        "SMS",
+        "EMAIL",
+        "EVENT"
+      ]
+    },
+    {
+      "businessService": "family-service",
+      "module": "family-service",
+      "action": "APPROVE",
+      "channelNames": [
+        "SMS",
+        "EMAIL",
+        "EVENT"
+      ]
+    },
+    {
+      "businessService": "family-service",
+      "module": "family-service",
+      "action": "REJECT",
+      "channelNames": [
+        "SMS",
+        "EMAIL",
+        "EVENT"
+      ]
     }
   ]
 }
