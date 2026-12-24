@@ -1,0 +1,1846 @@
+{
+  "tenantId": "pg",
+  "moduleName": "VoiceBot",
+  "frs_smart_faq": [
+    {
+      "code": "frs_smart_faq.csv_00000001",
+      "source": "frs_smart_faq.csv",
+      "module": "Asset Management",
+      "question": "TAB question",
+      "answer": "TAB answer",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000002",
+      "source": "frs_smart_faq.csv",
+      "module": "Asset Management",
+      "question": "What are the consequences of not following the structured multi-level verification and approval workflow for asset-related data and supporting documents?",
+      "answer": "TAB The asset-related data and supporting documents will not be thoroughly validated, and assets may be assigned without clear ownership tracking and improved utilization.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000003",
+      "source": "frs_smart_faq.csv",
+      "module": "Asset Management",
+      "question": "TAB question",
+      "answer": "TAB answer",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000004",
+      "source": "frs_smart_faq.csv",
+      "module": "Asset Management",
+      "question": "What are the conditions for an asset to be recorded in the system after being approved?",
+      "answer": "TAB The asset must have undergone multiple levels of verification and approval, ensuring that all asset-related data and supporting documents are thoroughly validated.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000005",
+      "source": "frs_smart_faq.csv",
+      "module": "Asset Management",
+      "question": "TAB question",
+      "answer": "TAB answer",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000006",
+      "source": "frs_smart_faq.csv",
+      "module": "Asset Management",
+      "question": "What is the expected timeframe for automated depreciation calculations to be performed and updated in the system?",
+      "answer": "TAB The automated depreciation calculations are expected to be performed and updated in real-time, ensuring accurate financial records.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000007",
+      "source": "frs_smart_faq.csv",
+      "module": "Asset Management",
+      "question": "TAB question",
+      "answer": "TAB answer",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000008",
+      "source": "frs_smart_faq.csv",
+      "module": "Asset Management",
+      "question": "What are the key processes facilitated by the system for asset management?",
+      "answer": "TAB The system facilitates key processes such as asset return, maintenance scheduling, depreciation tracking, and disposal management.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000009",
+      "source": "frs_smart_faq.csv",
+      "module": "Asset Management",
+      "question": "TAB question",
+      "answer": "TAB answer",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000010",
+      "source": "frs_smart_faq.csv",
+      "module": "Asset Management",
+      "question": "What happens when an asset is returned to the system, and how is it handled?",
+      "answer": "TAB The asset is handled through the asset return process, which involves updating the asset's status and potentially reassigning it to another department or employee.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000011",
+      "source": "frs_smart_faq.csv",
+      "module": "Asset Management",
+      "question": "TAB question",
+      "answer": "TAB answer",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000012",
+      "source": "frs_smart_faq.csv",
+      "module": "Asset Management",
+      "question": "How does the system ensure data accuracy, transparency, and accountability through a structured multi-level verification and approval workflow?",
+      "answer": "TAB The system ensures data accuracy, transparency, and accountability by requiring multiple levels of verification and approval for asset-related data and supporting documents.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000013",
+      "source": "frs_smart_faq.csv",
+      "module": "Asset Management",
+      "question": "TAB question",
+      "answer": "TAB answer",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000014",
+      "source": "frs_smart_faq.csv",
+      "module": "Asset Management",
+      "question": "What types of supporting documents are required for asset creation and submission?",
+      "answer": "TAB The system requires detailed specifications, financial year, department, category, and other relevant documents for asset creation and submission.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000015",
+      "source": "frs_smart_faq.csv",
+      "module": "Asset Management",
+      "question": "TAB question",
+      "answer": "TAB answer",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000016",
+      "source": "frs_smart_faq.csv",
+      "module": "Asset Management",
+      "question": "What is the purpose of QR code integration in the system for asset tracking?",
+      "answer": "TAB The QR code integration enables quick identification and real-time access to asset information.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000017",
+      "source": "frs_smart_faq.csv",
+      "module": "Asset Management",
+      "question": "TAB question",
+      "answer": "TAB answer",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000018",
+      "source": "frs_smart_faq.csv",
+      "module": "Asset Management",
+      "question": "What is the expected timeframe for automated depreciation tracking to be performed and updated in the system?",
+      "answer": "TAB The automated depreciation tracking is expected to be performed and updated in real-time, ensuring accurate financial records.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000019",
+      "source": "frs_smart_faq.csv",
+      "module": "Asset Management",
+      "question": "TAB question",
+      "answer": "TAB answer",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000020",
+      "source": "frs_smart_faq.csv",
+      "module": "Asset Management",
+      "question": "How does the system support efficient asset utilization and ownership tracking across departments and employees?",
+      "answer": "TAB The system supports efficient asset utilization and ownership tracking through clear assignment and tracking of assets.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000021",
+      "source": "frs_smart_faq.csv",
+      "module": "Asset Management",
+      "question": "TAB question",
+      "answer": "TAB answer",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000022",
+      "source": "frs_smart_faq.csv",
+      "module": "Asset Management",
+      "question": "What happens when an asset is disposed of, and how is it handled?",
+      "answer": "TAB The asset is handled through the disposal management process, which involves updating the asset's status and potentially reassigning its value to the organization.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000023",
+      "source": "frs_smart_faq.csv",
+      "module": "Asset Management",
+      "question": "TAB question",
+      "answer": "TAB answer",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000024",
+      "source": "frs_smart_faq.csv",
+      "module": "Asset Management",
+      "question": "How does the system enable data-driven decision-making through dashboards, reports, and analytics?",
+      "answer": "TAB The system enables data-driven decision-making by providing real-time data and analytics on asset performance, maintenance, and utilization.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000025",
+      "source": "frs_smart_faq.csv",
+      "module": "Asset Management",
+      "question": "TAB question",
+      "answer": "TAB answer",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000026",
+      "source": "frs_smart_faq.csv",
+      "module": "Asset Management",
+      "question": "What are the conditions for an asset to be created and recorded in the system?",
+      "answer": "TAB The asset must have detailed specifications, financial year, department, category, and other relevant information.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000027",
+      "source": "frs_smart_faq.csv",
+      "module": "Asset Management",
+      "question": "TAB question",
+      "answer": "TAB answer",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000028",
+      "source": "frs_smart_faq.csv",
+      "module": "Asset Management",
+      "question": "What types of supporting documents are required for asset upload and management?",
+      "answer": "TAB The system requires detailed specifications, financial year, department, category, and other relevant documents for asset upload and management.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000029",
+      "source": "frs_smart_faq.csv",
+      "module": "Asset Management",
+      "question": "TAB question",
+      "answer": "TAB answer",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000030",
+      "source": "frs_smart_faq.csv",
+      "module": "Asset Management",
+      "question": "What are the conditions for an asset to be assigned to an employee or department?",
+      "answer": "TAB The asset must have undergone multiple levels of verification and approval, ensuring that all asset-related data and supporting documents are thoroughly validated.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000031",
+      "source": "frs_smart_faq.csv",
+      "module": "Asset Management",
+      "question": "TAB question",
+      "answer": "TAB answer",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000032",
+      "source": "frs_smart_faq.csv",
+      "module": "Asset Management",
+      "question": "What are the steps involved in the three-level workflow for asset creation and submission?",
+      "answer": "TAB The three-level workflow involves an initiator, verifier, and approver, with each level requiring specific actions and approvals.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000033",
+      "source": "frs_smart_faq.csv",
+      "module": "Asset Management",
+      "question": "TAB question",
+      "answer": "TAB answer",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000034",
+      "source": "frs_smart_faq.csv",
+      "module": "Asset Management",
+      "question": "What are the conditions for an asset to be approved and activated in the system?",
+      "answer": "TAB The asset must have undergone multiple levels of verification and approval, ensuring that all asset-related data and supporting documents are thoroughly validated.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000035",
+      "source": "frs_smart_faq.csv",
+      "module": "Asset Management",
+      "question": "TAB question",
+      "answer": "TAB answer",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000036",
+      "source": "frs_smart_faq.csv",
+      "module": "Asset Management",
+      "question": "What are the conditions for an asset to be verified and scrutinized by the verifier?",
+      "answer": "TAB The asset must have been submitted by the initiator and must meet the system's requirements for verification.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000037",
+      "source": "frs_smart_faq.csv",
+      "module": "Asset Management",
+      "question": "TAB question",
+      "answer": "TAB answer",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000038",
+      "source": "frs_smart_faq.csv",
+      "module": "Asset Management",
+      "question": "What are the conditions for an asset to be approved by the approver?",
+      "answer": "TAB The asset must have undergone multiple levels of verification and approval, ensuring that all asset-related data and supporting documents are thoroughly validated.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000039",
+      "source": "frs_smart_faq.csv",
+      "module": "Asset Management",
+      "question": "TAB question",
+      "answer": "TAB answer",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000040",
+      "source": "frs_smart_faq.csv",
+      "module": "Asset Management",
+      "question": "What are the conditions for an asset to be assigned to an employee or department after approval?",
+      "answer": "TAB The asset must have undergone multiple levels of verification and approval, ensuring that all asset-related data and supporting documents are thoroughly validated.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000041",
+      "source": "frs_smart_faq.csv",
+      "module": "Pet Registration",
+      "question": "Can I register/login using mobile number/OTP or credentials?",
+      "answer": "Yes, you can register/login using your mobile number/OTP or credentials.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000042",
+      "source": "frs_smart_faq.csv",
+      "module": "Pet Registration",
+      "question": "What is the process for creating a new pet registration application?",
+      "answer": "You can create a new pet registration application by following the application creation process.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000043",
+      "source": "frs_smart_faq.csv",
+      "module": "Pet Registration",
+      "question": "What information do I need to provide for my pet's registration?",
+      "answer": "You need to provide your pet's type, breed, age, gender, color, and identification marks.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000044",
+      "source": "frs_smart_faq.csv",
+      "module": "Pet Registration",
+      "question": "How do I update my owner information for the pet registration?",
+      "answer": "You can edit your owner details, including name, address, and contact information.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000045",
+      "source": "frs_smart_faq.csv",
+      "module": "Pet Registration",
+      "question": "What documents do I need to upload for the pet registration?",
+      "answer": "You need to upload your pet's vaccination certificate, ID proof, and a pet photo.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000046",
+      "source": "frs_smart_faq.csv",
+      "module": "Pet Registration",
+      "question": "What happens if I submit the application with incomplete information?",
+      "answer": "The application will be rejected due to incomplete information.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000047",
+      "source": "frs_smart_faq.csv",
+      "module": "Pet Registration",
+      "question": "How do I check the status of my pet registration application?",
+      "answer": "You can view the status of your application under \"My Applications\".",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000048",
+      "source": "frs_smart_faq.csv",
+      "module": "Pet Registration",
+      "question": "Will I receive notifications when my application status changes?",
+      "answer": "Yes, you will receive SMS/Email notifications for status updates.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000049",
+      "source": "frs_smart_faq.csv",
+      "module": "Pet Registration",
+      "question": "When can I make the payment for the pet registration?",
+      "answer": "You can make the payment after your application has been approved.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000050",
+      "source": "frs_smart_faq.csv",
+      "module": "Pet Registration",
+      "question": "How do I obtain a receipt for my payment?",
+      "answer": "You can download the payment receipt.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000051",
+      "source": "frs_smart_faq.csv",
+      "module": "Pet Registration",
+      "question": "How do I obtain the Pet Registration Certificate?",
+      "answer": "You can download the certificate after your application has been approved.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000052",
+      "source": "frs_smart_faq.csv",
+      "module": "Pet Registration",
+      "question": "What if I need to make changes to my application after submission?",
+      "answer": "You can edit your application before submission or if it is sent back for correction.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000053",
+      "source": "frs_smart_faq.csv",
+      "module": "Pet Registration",
+      "question": "How do I renew my pet's registration?",
+      "answer": "You can apply for renewal of your pet's registration.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000054",
+      "source": "frs_smart_faq.csv",
+      "module": "Pet Registration",
+      "question": "How do counter employees access the system?",
+      "answer": "Counter employees can log in to the system.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000055",
+      "source": "frs_smart_faq.csv",
+      "module": "Pet Registration",
+      "question": "Who can create a pet registration application on behalf of a citizen?",
+      "answer": "A counter employee can create a pet registration application on behalf of a citizen.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000056",
+      "source": "frs_smart_faq.csv",
+      "module": "Pet Registration",
+      "question": "What information do counter employees need to enter for the pet registration?",
+      "answer": "Counter employees need to enter the pet and owner details provided by the citizen.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000057",
+      "source": "frs_smart_faq.csv",
+      "module": "Pet Registration",
+      "question": "What happens to documents submitted physically by the citizen?",
+      "answer": "Counter employees can upload the documents submitted physically by the citizen.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000058",
+      "source": "frs_smart_faq.csv",
+      "module": "Pet Registration",
+      "question": "Who can submit the application on behalf of the citizen?",
+      "answer": "A counter employee can submit the application on behalf of the citizen.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000059",
+      "source": "frs_smart_faq.csv",
+      "module": "Pet Registration",
+      "question": "Who is responsible for collecting and recording payment?",
+      "answer": "A counter employee is responsible for collecting and recording payment.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000060",
+      "source": "frs_smart_faq.csv",
+      "module": "Pet Registration",
+      "question": "Who generates the receipt for the citizen?",
+      "answer": "A counter employee generates and prints the receipt for the citizen.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000061",
+      "source": "frs_smart_faq.csv",
+      "module": "Pet Registration",
+      "question": "Can I still submit the application if I don't have all the required documents?",
+      "answer": "No, you need to upload all the required documents to submit the application.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000062",
+      "source": "frs_smart_faq.csv",
+      "module": "Pet Registration",
+      "question": "What happens if I enter an invalid phone number?",
+      "answer": "The application will be rejected due to an invalid phone number.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000063",
+      "source": "frs_smart_faq.csv",
+      "module": "Pet Registration",
+      "question": "How long does it take to process the pet registration application?",
+      "answer": "The processing time for the pet registration application is typically within [insert timeframe].",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000064",
+      "source": "frs_smart_faq.csv",
+      "module": "Pet Registration",
+      "question": "What is the step-by-step process for creating a new pet registration application?",
+      "answer": "You can create a new pet registration application by following these steps: [insert steps].",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000065",
+      "source": "frs_smart_faq.csv",
+      "module": "Pet Registration",
+      "question": "What if I need to register a pet that is not a typical household pet?",
+      "answer": "You can contact the counter employee for assistance with registering a non-typical household pet.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000066",
+      "source": "frs_smart_faq.csv",
+      "module": "Pet Registration",
+      "question": "How does the system determine the status of my application?",
+      "answer": "The system determines the status of your application based on the following criteria: [insert criteria].",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000067",
+      "source": "frs_smart_faq.csv",
+      "module": "Pet Registration",
+      "question": "What documents do I need to provide for the pet registration?",
+      "answer": "You need to provide your pet's vaccination certificate, ID proof, and a pet photo.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000068",
+      "source": "frs_smart_faq.csv",
+      "module": "Water Tanker Citizen Request Service",
+      "question": "What types of data are included in the reports generated by the Water Tanker Citizen Request Service?",
+      "answer": "Reports generated by the Water Tanker Citizen Request Service include data on requests, payments, and deliveries.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000069",
+      "source": "frs_smart_faq.csv",
+      "module": "Water Tanker Citizen Request Service",
+      "question": "What is the minimum role required for a user to view the status of a water tanker request?",
+      "answer": "A user must have a role of Citizen, CSC operator, ULB official, or State admin to view the status of a water tanker request.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000070",
+      "source": "frs_smart_faq.csv",
+      "module": "Water Tanker Citizen Request Service",
+      "question": "What is the approval hierarchy for a water tanker request submitted by a citizen?",
+      "answer": "A water tanker request submitted by a citizen requires approval from a CSC operator, followed by an ULB official, and finally a State admin.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000071",
+      "source": "frs_smart_faq.csv",
+      "module": "Water Tanker Citizen Request Service",
+      "question": "What are the possible states that a water tanker request can be in during the configurable workflow?",
+      "answer": "A water tanker request can be in the following states during the configurable workflow: submitted, inspected, approved, and paid.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000072",
+      "source": "frs_smart_faq.csv",
+      "module": "Water Tanker Citizen Request Service",
+      "question": "What is the frequency of reminder notifications sent to citizens for unpaid or partially paid fees?",
+      "answer": "Reminder notifications are sent to citizens at regular intervals until the fees are paid in full.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000073",
+      "source": "frs_smart_faq.csv",
+      "module": "Tree Pruning Citizen Request Service",
+      "question": "TAB What are the reasons for rejecting a tree pruning citizen request?",
+      "answer": "TAB The request will be rejected if it lacks location details or supporting evidence.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000074",
+      "source": "frs_smart_faq.csv",
+      "module": "Tree Pruning Citizen Request Service",
+      "question": "TAB What is the minimum information required for a valid tree pruning request?",
+      "answer": "TAB A valid request must include location details and a description of the issue.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000075",
+      "source": "frs_smart_faq.csv",
+      "module": "Tree Pruning Citizen Request Service",
+      "question": "TAB What is the expected response time for tree pruning citizen requests?",
+      "answer": "TAB The expected response time for tree pruning requests is not explicitly stated, but the system ensures timely action for maintaining public safety and infrastructure.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000076",
+      "source": "frs_smart_faq.csv",
+      "module": "Tree Pruning Citizen Request Service",
+      "question": "TAB What is the role-based workflow for municipal staff handling tree pruning requests?",
+      "answer": "TAB Municipal staff will follow a structured workflow for request handling, verification, and completion, with role-based access and assignment of requests to field teams.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000077",
+      "source": "frs_smart_faq.csv",
+      "module": "Tree Pruning Citizen Request Service",
+      "question": "TAB What happens if a citizen submits a request for a tree that is not within the urban area?",
+      "answer": "TAB The request will be rejected due to the tree being outside the urban area.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000078",
+      "source": "frs_smart_faq.csv",
+      "module": "Tree Pruning Citizen Request Service",
+      "question": "TAB How does the system compare the priority of tree pruning requests?",
+      "answer": "TAB The system does not explicitly state how it compares the priority of requests, but it ensures efficient request handling and response by municipal authorities.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000079",
+      "source": "frs_smart_faq.csv",
+      "module": "Tree Pruning Citizen Request Service",
+      "question": "TAB What types of supporting documents can citizens upload with their tree pruning requests?",
+      "answer": "TAB Citizens can upload supporting images or documents with their requests.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000080",
+      "source": "frs_smart_faq.csv",
+      "module": "Tree Pruning Citizen Request Service",
+      "question": "TAB Under what circumstances will a tree pruning request be rejected due to obstruction?",
+      "answer": "TAB A request will be rejected if the obstruction is not related to roads, streetlights, buildings, or electrical lines.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000081",
+      "source": "frs_smart_faq.csv",
+      "module": "Tree Pruning Citizen Request Service",
+      "question": "TAB What is the purpose of capturing location details with a description of the issue in a tree pruning request?",
+      "answer": "TAB Capturing location details and a description of the issue helps municipal authorities to efficiently address the issue and ensure public safety.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000082",
+      "source": "frs_smart_faq.csv",
+      "module": "Tree Pruning Citizen Request Service",
+      "question": "TAB What is the expected time frame for completing a tree pruning request?",
+      "answer": "TAB The expected time frame for completing a request is not explicitly stated, but the system ensures timely action for maintaining public safety and infrastructure.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000083",
+      "source": "frs_smart_faq.csv",
+      "module": "Tree Pruning Citizen Request Service",
+      "question": "TAB How does the system ensure transparency in service delivery for tree pruning requests?",
+      "answer": "TAB The system ensures transparency through real-time tracking, notifications, and a structured workflow for request handling, verification, and completion.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000084",
+      "source": "frs_smart_faq.csv",
+      "module": "Tree Pruning Citizen Request Service",
+      "question": "TAB What happens if a citizen submits a request for a tree that is already scheduled for pruning?",
+      "answer": "TAB The system will likely update the status of the existing request and notify the citizen of the new status.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000085",
+      "source": "frs_smart_faq.csv",
+      "module": "Tree Pruning Citizen Request Service",
+      "question": "TAB How does the system prioritize tree pruning requests?",
+      "answer": "TAB The system does not explicitly state how it prioritizes requests, but it ensures efficient request handling and response by municipal authorities.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000086",
+      "source": "frs_smart_faq.csv",
+      "module": "Tree Pruning Citizen Request Service",
+      "question": "TAB Can citizens upload multiple images with their tree pruning requests?",
+      "answer": "TAB Yes, citizens can upload multiple images with their requests.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000087",
+      "source": "frs_smart_faq.csv",
+      "module": "Tree Pruning Citizen Request Service",
+      "question": "TAB Under what circumstances will a tree pruning request be rejected due to lack of supporting evidence?",
+      "answer": "TAB A request will be rejected if it lacks supporting images or documents.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000088",
+      "source": "frs_smart_faq.csv",
+      "module": "Tree Pruning Citizen Request Service",
+      "question": "TAB What is the purpose of the \"My Applications\" feature for tree pruning requests?",
+      "answer": "TAB The \"My Applications\" feature allows citizens to track the status of their requests in real-time.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000089",
+      "source": "frs_smart_faq.csv",
+      "module": "Tree Pruning Citizen Request Service",
+      "question": "TAB What is the expected response time for notifications on tree pruning request status updates?",
+      "answer": "TAB The expected response time for notifications is not explicitly stated, but the system ensures timely action for maintaining public safety and infrastructure.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000090",
+      "source": "frs_smart_faq.csv",
+      "module": "Tree Pruning Citizen Request Service",
+      "question": "TAB How does the system maintain records for monitoring, reporting, and audit purposes?",
+      "answer": "TAB The system maintains records of submitted requests, including history and status updates.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000091",
+      "source": "frs_smart_faq.csv",
+      "module": "Tree Pruning Citizen Request Service",
+      "question": "TAB What happens if a citizen submits a request for a tree that is not hazardous or obstructive?",
+      "answer": "TAB The request will be handled as a regular tree pruning request, with the citizen notified of the status and any necessary actions.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000092",
+      "source": "frs_smart_faq.csv",
+      "module": "Tree Pruning Citizen Request Service",
+      "question": "TAB How does the system ensure efficient coordination between citizens and field staff for tree pruning requests?",
+      "answer": "TAB The system ensures efficient coordination through real-time tracking, notifications, and a structured workflow for request handling, verification, and completion.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000093",
+      "source": "frs_smart_faq.csv",
+      "module": "Tree Pruning Citizen Request Service",
+      "question": "TAB Can citizens upload documents in addition to images with their tree pruning requests?",
+      "answer": "TAB Yes, citizens can upload documents in addition to images with their requests.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000094",
+      "source": "frs_smart_faq.csv",
+      "module": "Tree Pruning Citizen Request Service",
+      "question": "TAB Under what circumstances will a tree pruning request be rejected due to lack of location details?",
+      "answer": "TAB A request will be rejected if it lacks location details.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000095",
+      "source": "frs_smart_faq.csv",
+      "module": "Tree Pruning Citizen Request Service",
+      "question": "TAB What is the purpose of the role-based workflow for municipal staff handling tree pruning requests?",
+      "answer": "TAB The role-based workflow ensures that municipal staff have the necessary access and permissions to handle requests efficiently.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000096",
+      "source": "frs_smart_faq.csv",
+      "module": "Tree Pruning Citizen Request Service",
+      "question": "TAB What is the expected time frame for updating the status of a tree pruning request?",
+      "answer": "TAB The expected time frame for updating the status of a request is not explicitly stated, but the system ensures timely action for maintaining public safety and infrastructure.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000097",
+      "source": "frs_smart_faq.csv",
+      "module": "Tree Pruning Citizen Request Service",
+      "question": "TAB How does the system ensure that tree pruning requests are handled in a structured and efficient manner?",
+      "answer": "TAB The system ensures efficient request handling and response by municipal authorities through a structured workflow and real-time tracking.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000098",
+      "source": "frs_smart_faq.csv",
+      "module": "Tree Pruning Citizen Request Service",
+      "question": "TAB What happens if a citizen submits a request for a tree that is outside of the urban area, but is adjacent to the urban area?",
+      "answer": "TAB The request will be rejected due to the tree being outside the urban area.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000099",
+      "source": "frs_smart_faq.csv",
+      "module": "Tree Pruning Citizen Request Service",
+      "question": "TAB How does the system compare the priority of tree pruning requests in terms of infrastructure safety?",
+      "answer": "TAB The system does not explicitly state how it compares the priority of requests, but it ensures efficient request handling and response by municipal authorities.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000100",
+      "source": "frs_smart_faq.csv",
+      "module": "Tree Pruning Citizen Request Service",
+      "question": "TAB Can citizens upload images or documents with their tree pruning requests?",
+      "answer": "TAB Yes, citizens can upload images or documents with their requests.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000101",
+      "source": "frs_smart_faq.csv",
+      "module": "Tree Pruning Citizen Request Service",
+      "question": "TAB Under what circumstances will a tree pruning request be rejected due to lack of description of the issue?",
+      "answer": "TAB A request will be rejected if it lacks a description of the issue.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000102",
+      "source": "frs_smart_faq.csv",
+      "module": "Tree Pruning Citizen Request Service",
+      "question": "TAB What is the purpose of the \"Assignment of requests to field teams\" feature for tree pruning requests?",
+      "answer": "TAB The \"Assignment of requests to field teams\" feature ensures that requests are handled by the most appropriate team for efficient completion.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000103",
+      "source": "frs_smart_faq.csv",
+      "module": "Tree Pruning Citizen Request Service",
+      "question": "TAB What is the expected response time for tree pruning requests in terms of public safety?",
+      "answer": "TAB The expected response time for tree pruning requests is not explicitly stated, but the system ensures timely action for maintaining public safety and infrastructure.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000104",
+      "source": "frs_smart_faq.csv",
+      "module": "Tree Pruning Citizen Request Service",
+      "question": "TAB How does the system ensure that tree pruning requests are completed in a timely manner?",
+      "answer": "TAB The system ensures timely action for maintaining public safety and infrastructure through a structured workflow and real-time tracking.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000105",
+      "source": "frs_smart_faq.csv",
+      "module": "Tree Pruning Citizen Request Service",
+      "question": "TAB What happens if a citizen submits a request for a tree that is already being pruned by another team?",
+      "answer": "TAB The system will likely update the status of the existing request and notify the citizen of the new status.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000106",
+      "source": "frs_smart_faq.csv",
+      "module": "Tree Pruning Citizen Request Service",
+      "question": "TAB How does the system compare the priority of tree pruning requests in terms of urban greenery maintenance?",
+      "answer": "TAB The system does not explicitly state how it compares the priority of requests, but it ensures efficient request handling and response by municipal authorities.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000107",
+      "source": "frs_smart_faq.csv",
+      "module": "Tree Pruning Citizen Request Service",
+      "question": "TAB Can citizens upload images or documents with their tree pruning requests in addition to location details?",
+      "answer": "TAB Yes, citizens can upload images or documents with their requests in addition to location details.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000108",
+      "source": "frs_smart_faq.csv",
+      "module": "Tree Pruning Citizen Request Service",
+      "question": "TAB Under what circumstances will a tree pruning request be rejected due to lack of online submission?",
+      "answer": "TAB A request will be rejected if it is not submitted online.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000109",
+      "source": "frs_smart_faq.csv",
+      "module": "Tree Pruning Citizen Request Service",
+      "question": "TAB What is the purpose of the \"Real-time request tracking via 'My Applications'\" feature for tree pruning requests?",
+      "answer": "TAB The \"Real-time request tracking via 'My Applications'\" feature allows citizens to track the status of their requests in real-time.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000110",
+      "source": "frs_smart_faq.csv",
+      "module": "Tree Pruning Citizen Request Service",
+      "question": "TAB What is the expected response time for tree pruning requests in terms of infrastructure safety?",
+      "answer": "TAB The expected response time for tree pruning requests is not explicitly stated, but the system ensures timely action for maintaining public safety and infrastructure.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000111",
+      "source": "frs_smart_faq.csv",
+      "module": "Tree Pruning Citizen Request Service",
+      "question": "TAB How does the system ensure that tree pruning requests are handled in a structured and efficient manner in terms of infrastructure safety?",
+      "answer": "TAB The system ensures efficient request handling and response by municipal authorities through a structured workflow and real-time tracking.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000112",
+      "source": "frs_smart_faq.csv",
+      "module": "Tree Pruning Citizen Request Service",
+      "question": "TAB What happens if a citizen submits a request for a tree that is not hazardous or obstructive, but is still in need of pruning?",
+      "answer": "TAB The request will be handled as a regular tree pruning request, with the citizen notified of the status and any necessary actions.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000113",
+      "source": "frs_smart_faq.csv",
+      "module": "Tree Pruning Citizen Request Service",
+      "question": "TAB How does the system compare the priority of tree pruning requests in terms of public safety?",
+      "answer": "TAB The system does not explicitly state how it compares the priority of requests, but it ensures efficient request handling and response by municipal authorities.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000114",
+      "source": "frs_smart_faq.csv",
+      "module": "Tree Pruning Citizen Request Service",
+      "question": "TAB Can citizens upload images or documents with their tree pruning requests in addition to location details and description of the issue?",
+      "answer": "TAB Yes, citizens can upload images or documents with their requests in addition to location details and description of the issue.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000115",
+      "source": "frs_smart_faq.csv",
+      "module": "Tree Pruning Citizen Request Service",
+      "question": "TAB Under what circumstances will a tree pruning request be rejected due to lack of role-based workflow for municipal staff?",
+      "answer": "TAB A request will be rejected if it is not handled by municipal staff with the necessary access and permissions.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000116",
+      "source": "frs_smart_faq.csv",
+      "module": "Tree Pruning Citizen Request Service",
+      "question": "TAB What is the purpose of the \"Assignment of requests to field teams\" feature for tree pruning requests in terms of infrastructure safety?",
+      "answer": "TAB The \"Assignment of requests to field teams\" feature ensures that requests are handled by the most appropriate team for efficient completion and infrastructure safety.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000117",
+      "source": "frs_smart_faq.csv",
+      "module": "Tree Pruning Citizen Request Service",
+      "question": "TAB What is the expected response time for tree pruning requests in terms of urban greenery maintenance?",
+      "answer": "TAB The expected response time for tree pruning requests is not explicitly stated, but the system ensures timely action for maintaining public safety and infrastructure.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000118",
+      "source": "frs_smart_faq.csv",
+      "module": "Tree Pruning Citizen Request Service",
+      "question": "TAB How does the system ensure that tree pruning requests are completed in a timely manner in terms of urban greenery maintenance?",
+      "answer": "TAB The system ensures timely action for maintaining public safety and infrastructure through a structured workflow and real-time tracking.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000119",
+      "source": "frs_smart_faq.csv",
+      "module": "Tree Pruning Citizen Request Service",
+      "question": "TAB What happens if a citizen submits a request for a tree that is already scheduled for pruning, but the pruning is not yet complete?",
+      "answer": "TAB The system will likely update the status of the existing request",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000120",
+      "source": "frs_smart_faq.csv",
+      "module": "Street Vendors Management",
+      "question": "question",
+      "answer": "answer",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000121",
+      "source": "frs_smart_faq.csv",
+      "module": "Street Vendors Management",
+      "question": "What triggers a reminder notification for a street vendor's application?",
+      "answer": "A reminder notification is triggered when a street vendor's application has unpaid or partially paid fees.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000122",
+      "source": "frs_smart_faq.csv",
+      "module": "Desludging Service",
+      "question": "What are the conditions for a desludging service application to be considered valid?",
+      "answer": "validation_rule\tA desludging service application is considered valid if it includes all required information, such as multiple trips and payment of fees for the service delivery online.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000123",
+      "source": "frs_smart_faq.csv",
+      "module": "Desludging Service",
+      "question": "What is the purpose of digitizing the desludging service lifecycle?",
+      "answer": "process\tTo streamline the desludging service lifecycle from request to disposal, eliminating the current manual process.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000124",
+      "source": "frs_smart_faq.csv",
+      "module": "Desludging Service",
+      "question": "What are the safety protocols for the collection, transportation, and disposal of faecal sludge?",
+      "answer": "validation_rule\tThe collection, transportation, and disposal of faecal sludge must be done at authorized FSTP/STP facilities to ensure safe disposal.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000125",
+      "source": "frs_smart_faq.csv",
+      "module": "Desludging Service",
+      "question": "What features should a seamless, transparent, and user-friendly interface for citizens and Urban Local Bodies (ULBs) include?",
+      "answer": "document_requirement\tA seamless, transparent, and user-friendly interface for citizens and ULBs should include features such as online application submission, schedule desludging operation, and updating vehicle entry in the FSTP/STP plant.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000126",
+      "source": "frs_smart_faq.csv",
+      "module": "Desludging Service",
+      "question": "What metrics should be tracked for efficient monitoring, tracking, and reporting of desludging operations?",
+      "answer": "document_requirement\tEfficient monitoring, tracking, and reporting of desludging operations should include metrics such as desludging operation schedule, vehicle entry in the FSTP/STP plant, and reporting and dashboards.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000127",
+      "source": "frs_smart_faq.csv",
+      "module": "Desludging Service",
+      "question": "What are the environmental and health benefits of proper waste management through the desludging service?",
+      "answer": "document_requirement\tProper waste management through the desludging service improves environmental sanitation and promotes public health by reducing the risk of waterborne diseases and environmental pollution.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000128",
+      "source": "frs_smart_faq.csv",
+      "module": "Desludging Service",
+      "question": "What is the purpose of reducing manual intervention and enhancing accountability via role-based workflows?",
+      "answer": "process\tTo reduce manual intervention and enhance accountability via role-based workflows, ensuring that each user has a clear role and responsibility in the desludging service process.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000129",
+      "source": "frs_smart_faq.csv",
+      "module": "Desludging Service",
+      "question": "What data should be available for data-driven decision-making through dashboards and analytics?",
+      "answer": "document_requirement\tData available for data-driven decision-making through dashboards and analytics should include metrics such as desludging operation schedule, vehicle entry in the FSTP/STP plant, and reporting and dashboards.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000130",
+      "source": "frs_smart_faq.csv",
+      "module": "Desludging Service",
+      "question": "What is the purpose of enabling urban-rural convergence for desludging services?",
+      "answer": "process\tTo enable urban-rural convergence for desludging services, ensuring that desludging services are accessible and available to both urban and rural areas.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000131",
+      "source": "frs_smart_faq.csv",
+      "module": "Desludging Service",
+      "question": "What are the conditions for approval and rejection of desludging service applications?",
+      "answer": "rejection_reason\tDesludging service applications can be rejected if they are incomplete, do not meet the required standards, or are not submitted through the authorized channels.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000132",
+      "source": "frs_smart_faq.csv",
+      "module": "Desludging Service",
+      "question": "What information should be configured for employees, desludging operators, city boundary details, users, user role, department designations, and city details?",
+      "answer": "document_requirement\tMasters configurations for employees, desludging operators, city boundary details, users, user role, department designations, and city details should include information such as employee roles, desludging operator licenses, city boundary details, and user roles.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000133",
+      "source": "frs_smart_faq.csv",
+      "module": "Desludging Service",
+      "question": "What types of notifications should be sent to citizens and ULBs?",
+      "answer": "document_requirement\tNotifications should be sent to citizens and ULBs for events such as desludging operation schedule, vehicle entry in the FSTP/STP plant, and application submission status.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000134",
+      "source": "frs_smart_faq.csv",
+      "module": "Desludging Service",
+      "question": "What are the options for submitting desludging service applications?",
+      "answer": "document_requirement\tDesludging service applications can be submitted online by citizens and ULBs through the portal.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000135",
+      "source": "frs_smart_faq.csv",
+      "module": "Desludging Service",
+      "question": "What is the process for scheduling desludging operations?",
+      "answer": "process\tThe process for scheduling desludging operations involves submitting an application, scheduling the operation, and updating the vehicle entry in the FSTP/STP plant.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000136",
+      "source": "frs_smart_faq.csv",
+      "module": "Desludging Service",
+      "question": "What is the purpose of updating the vehicle entry in the FSTP/STP plant?",
+      "answer": "process\tTo update the vehicle entry in the FSTP/STP plant, ensuring that the vehicle is properly registered and accounted for in the desludging operation.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000137",
+      "source": "frs_smart_faq.csv",
+      "module": "Desludging Service",
+      "question": "What metrics should be tracked for reporting and dashboards?",
+      "answer": "document_requirement\tReporting and dashboards should include metrics such as desludging operation schedule, vehicle entry in the FSTP/STP plant, and application submission status.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000138",
+      "source": "frs_smart_faq.csv",
+      "module": "Desludging Service",
+      "question": "What are the functional requirements for the desludging service module?",
+      "answer": "document_requirement\tThe functional requirements for the desludging service module include features such as online application submission, schedule desludging operation, and updating vehicle entry in the FSTP/STP plant.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000139",
+      "source": "frs_smart_faq.csv",
+      "module": "Desludging Service",
+      "question": "What are the list of functionalities for the desludging service module?",
+      "answer": "document_requirement\tThe list of functionalities for the desludging service module includes features such as portal, data entry form, and reporting and dashboards.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000140",
+      "source": "frs_smart_faq.csv",
+      "module": "Desludging Service",
+      "question": "What is the provision for citizens to make desludging requests online?",
+      "answer": "document_requirement\tThe provision for citizens to make desludging requests online includes features such as online application submission and schedule desludging operation.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000141",
+      "source": "frs_smart_faq.csv",
+      "module": "Desludging Service",
+      "question": "What is the provision for States/UTs/Cities to enter data using a data entry form at the backend?",
+      "answer": "document_requirement\tThe provision for States/UTs/Cities to enter data using a data entry form at the backend includes features such as data entry form, admin boundaries, and user roles mapping.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000142",
+      "source": "frs_smart_faq.csv",
+      "module": "Desludging Service",
+      "question": "What are the language options available for first-time registration via the web portal?",
+      "answer": "Registration can be done in multiple languages during first-time registration via the web portal.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000143",
+      "source": "frs_smart_faq.csv",
+      "module": "Desludging Service",
+      "question": "What is the login method for citizens and counter employees via the web portal?",
+      "answer": "OTP-based login is required for citizens and counter employees via the web portal.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000144",
+      "source": "frs_smart_faq.csv",
+      "module": "Desludging Service",
+      "question": "How do different levels of employees access the system?",
+      "answer": "Login credentials are provided for various hierarchies of employees.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000145",
+      "source": "frs_smart_faq.csv",
+      "module": "Desludging Service",
+      "question": "What information is available on a citizen's or counter employee's personalized profile?",
+      "answer": "A citizen's or counter employee's profile contains personalized information.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000146",
+      "source": "frs_smart_faq.csv",
+      "module": "Desludging Service",
+      "question": "Who can apply for desludging services?",
+      "answer": "Call center executives, citizens, and counter employees can apply for desludging services.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000147",
+      "source": "frs_smart_faq.csv",
+      "module": "Desludging Service",
+      "question": "Is a property ID required to apply for desludging services?",
+      "answer": "A property ID is required to be added by the citizen to mark the septic tank with prior information.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000148",
+      "source": "frs_smart_faq.csv",
+      "module": "Desludging Service",
+      "question": "How are property types mapped in the system?",
+      "answer": "Different types of properties are mapped as per centralized master data common for all states.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000149",
+      "source": "frs_smart_faq.csv",
+      "module": "Desludging Service",
+      "question": "How are property sub-types mapped in the system?",
+      "answer": "Different sub-types of properties are mapped as per centralized master data common for all states.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000150",
+      "source": "frs_smart_faq.csv",
+      "module": "Desludging Service",
+      "question": "How is property location pinned in the system?",
+      "answer": "Property location can be pinned using GIS integration with a centralized GIS provider at the central level.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000151",
+      "source": "frs_smart_faq.csv",
+      "module": "Desludging Service",
+      "question": "How are pincodes mapped in the system?",
+      "answer": "Pincodes are mapped as per the ULBs, villages (GPs).",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000152",
+      "source": "frs_smart_faq.csv",
+      "module": "Desludging Service",
+      "question": "What information can be provided for property address?",
+      "answer": "Call center executives, citizens, and counter employees can provide property address information such as city, locality, zone, block, and villages (GPs).",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000153",
+      "source": "frs_smart_faq.csv",
+      "module": "Desludging Service",
+      "question": "How are slum areas mapped in the system?",
+      "answer": "Slum areas can be mapped, and states can provide exceptions and rebates based on state rules and by-laws.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000154",
+      "source": "frs_smart_faq.csv",
+      "module": "Desludging Service",
+      "question": "What information is required for property location?",
+      "answer": "Property address information such as street name, door/house number, and location within ULB limits or Gram Panchayat is required.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000155",
+      "source": "frs_smart_faq.csv",
+      "module": "Desludging Service",
+      "question": "What information can be provided as a landmark?",
+      "answer": "Call center executives, citizens, or counter employees can provide landmark information.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000156",
+      "source": "frs_smart_faq.csv",
+      "module": "Desludging Service",
+      "question": "What information is required for road width?",
+      "answer": "Citizens must enter the road width to ensure the desludging/cesspool vehicle can be sent accordingly.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000157",
+      "source": "frs_smart_faq.csv",
+      "module": "Desludging Service",
+      "question": "What information is required for distance from the road?",
+      "answer": "Citizens must enter the distance from the road to the septic tank to ensure obstruction-free desludging.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000158",
+      "source": "frs_smart_faq.csv",
+      "module": "Desludging Service",
+      "question": "What types of pits can be chosen?",
+      "answer": "Pit types such as conventional septic tanks, septic tanks with soak pits, etc. can be chosen.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000159",
+      "source": "frs_smart_faq.csv",
+      "module": "Desludging Service",
+      "question": "What type of documentation is required for pit photos?",
+      "answer": "Citizens can upload pit photos as documentation.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000160",
+      "source": "frs_smart_faq.csv",
+      "module": "Desludging Service",
+      "question": "What payment options are available for desludging services?",
+      "answer": "Advance and final payments can be made by citizens, counter employees, or PSSOs.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000161",
+      "source": "frs_smart_faq.csv",
+      "module": "Desludging Service",
+      "question": "Who can edit application details before submitting the application?",
+      "answer": "Call center executives, counter employees, and citizens can edit application details before submitting the application.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000162",
+      "source": "frs_smart_faq.csv",
+      "module": "Desludging Service",
+      "question": "What triggers the generation of an acknowledgement form in the Desludging Service module?",
+      "answer": "An acknowledgement form is generated and can be downloaded in the pdf format when the service is initiated.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000163",
+      "source": "frs_smart_faq.csv",
+      "module": "Desludging Service",
+      "question": "Who is responsible for collecting payment for the Desludging Service when it is paid by cheque, cash, or demand draft?",
+      "answer": "Counter Employee is responsible for collecting payment for the Desludging Service when it is paid by cheque, cash, or demand draft.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000164",
+      "source": "frs_smart_faq.csv",
+      "module": "Desludging Service",
+      "question": "Who is responsible for collecting payment for the Desludging Service when it is paid online, via net banking, debit card, or credit card?",
+      "answer": "Citizen is responsible for collecting payment for the Desludging Service when it is paid online, via net banking, debit card, or credit card.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000165",
+      "source": "frs_smart_faq.csv",
+      "module": "Desludging Service",
+      "question": "How can a citizen download receipts for payments made in the Desludging Service?",
+      "answer": "A citizen can download receipts for payments made in the Desludging Service through the Citizen/CSC portal.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000166",
+      "source": "frs_smart_faq.csv",
+      "module": "Desludging Service",
+      "question": "How can a citizen track the status of their application in the Desludging Service?",
+      "answer": "A citizen can track the status of their application in the Desludging Service through the 'My Application' feature.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000167",
+      "source": "frs_smart_faq.csv",
+      "module": "Desludging Service",
+      "question": "Who can view the application timeline, including the status and comments, in the Desludging Service?",
+      "answer": "Citizen and Counter Employee can view the application timeline, including the status and comments, in the Desludging Service.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000168",
+      "source": "frs_smart_faq.csv",
+      "module": "Desludging Service",
+      "question": "What type of notification is available in the Desludging Service?",
+      "answer": "Notification is available in the Desludging Service.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000169",
+      "source": "frs_smart_faq.csv",
+      "module": "Desludging Service",
+      "question": "What type of notification is sent to citizens in the Desludging Service?",
+      "answer": "SMS notification is sent to citizens at every step where the application is forwarded in the Desludging Service.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000170",
+      "source": "frs_smart_faq.csv",
+      "module": "Desludging Service",
+      "question": "How are rates configured for the Desludging Service in different ULBs and villages (GPs)?",
+      "answer": "There is a common configurable rate master for ULBs and villages (GPs) in the Desludging Service.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000171",
+      "source": "frs_smart_faq.csv",
+      "module": "Desludging Service",
+      "question": "How are charges and calculations configured for the Desludging Service at the state level?",
+      "answer": "There is a configurable Charges & Calculation at the state level using the Calculation Engine in the Desludging Service.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000172",
+      "source": "frs_smart_faq.csv",
+      "module": "Desludging Service",
+      "question": "What types of data are configured at the central level in the Desludging Service?",
+      "answer": "There are common State Masters, including Property Ontology, Documents List, Employee Data Mapping, Boundary Data Mapping, and standard workflows, configured at the central level in the Desludging Service.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000173",
+      "source": "frs_smart_faq.csv",
+      "module": "Desludging Service",
+      "question": "How is the verification and approval flow configured in the Desludging Service?",
+      "answer": "There is a common Configurable Verification & Approval flow at the central level in the Desludging Service.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000174",
+      "source": "frs_smart_faq.csv",
+      "module": "Desludging Service",
+      "question": "How are employees registered in the Desludging Service?",
+      "answer": "Registration of employees is done using a data entry form at the front end by the states in the Desludging Service.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000175",
+      "source": "frs_smart_faq.csv",
+      "module": "Desludging Service",
+      "question": "How are PSSOs registered in the Desludging Service?",
+      "answer": "Registration of the PSSOs is done using a data entry form at the front end by the states in the Desludging Service.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000176",
+      "source": "frs_smart_faq.csv",
+      "module": "Desludging Service",
+      "question": "How are Municipal Owned Equipment (MOE) registered in the Desludging Service?",
+      "answer": "Registration of the Municipal Owned Equipment (MOE) is done using a data entry form at the front end by the states in the Desludging Service.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000177",
+      "source": "frs_smart_faq.csv",
+      "module": "Desludging Service",
+      "question": "How are vehicles registered in the Desludging Service?",
+      "answer": "Registration of the Vehicles is done using a data entry form at the front end by the states in the Desludging Service.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000178",
+      "source": "frs_smart_faq.csv",
+      "module": "Desludging Service",
+      "question": "How are drivers registered in the Desludging Service?",
+      "answer": "Registration of the drivers is done using a data entry form at the front end by the states in the Desludging Service.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000179",
+      "source": "frs_smart_faq.csv",
+      "module": "Desludging Service",
+      "question": "What measures are taken to protect sensitive data in the Desludging Service?",
+      "answer": "Protection of sensitive data is ensured in the Desludging Service.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000180",
+      "source": "frs_smart_faq.csv",
+      "module": "Desludging Service",
+      "question": "What changes can be made to a document in the Desludging Service?",
+      "answer": "Changes can be made to a document in the Desludging Service, including adding details of citizens, such as dimensions and trips.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000181",
+      "source": "frs_smart_faq.csv",
+      "module": "Desludging Service",
+      "question": "Who can assign a PSSO in the Desludging Service?",
+      "answer": "A PSSO can be assigned in the Desludging Service.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000182",
+      "source": "frs_smart_faq.csv",
+      "module": "Desludging Service",
+      "question": "What are the conditions under which a PSSO approval is required for a desludging request?",
+      "answer": "Approval is required when a desludging request is submitted.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000183",
+      "source": "frs_smart_faq.csv",
+      "module": "Desludging Service",
+      "question": "What is the responsibility of the PSSO in the vehicle assignment process?",
+      "answer": "The PSSO is responsible for assigning a vehicle to a desludging request.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000184",
+      "source": "frs_smart_faq.csv",
+      "module": "Desludging Service",
+      "question": "What is the role of the PSSO in updating trip schedules for desludging requests?",
+      "answer": "The PSSO updates trip schedules as per the requirements of the desludging request.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000185",
+      "source": "frs_smart_faq.csv",
+      "module": "Desludging Service",
+      "question": "What are the circumstances under which a PSSO can be reassigned to another PSSO?",
+      "answer": "A PSSO can be reassigned if their request has been rejected or declined.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000186",
+      "source": "frs_smart_faq.csv",
+      "module": "Desludging Service",
+      "question": "What is the authority of the PSSO in updating and rescheduling trips for desludging requests?",
+      "answer": "The PSSO has the authority to update and reschedule trips as needed.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000187",
+      "source": "frs_smart_faq.csv",
+      "module": "Desludging Service",
+      "question": "What information must be recorded by the plant operator in the vehicle log entry?",
+      "answer": "The plant operator must record Vehicle No., PSSO Name, Locality, Septage dumped, Trips, in and out time, comments, and any supporting documents.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000188",
+      "source": "frs_smart_faq.csv",
+      "module": "Desludging Service",
+      "question": "What is the purpose of mapping FSTP/STP with ULBs or villages?",
+      "answer": "The purpose is to cater to the demand of Urban Rural Convergence and to map villages with Rural FSTP/STP.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000189",
+      "source": "frs_smart_faq.csv",
+      "module": "Desludging Service",
+      "question": "What metrics are used to measure the performance of the desludging service on the dashboard?",
+      "answer": "The metrics include Total Requests, Total Sludge Treated, Average Desludging Service Cost, This FY Collection till Date, SLA Compliance, Average Citizen Rating, Top 3 Performing States, Bottom 3 Performing States, Desludging Service Collection By Usage Type, FSTP - Capacity Utilization, Monthly Septage Collected, and Total Cumulative Collection.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000190",
+      "source": "frs_smart_faq.csv",
+      "module": "Desludging Service",
+      "question": "What type of reports are available for the desludging service?",
+      "answer": "Desludging reports are available.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000191",
+      "source": "frs_smart_faq.csv",
+      "module": "Desludging Service",
+      "question": "What is the purpose of adding a QR code feature to the desludging service?",
+      "answer": "The purpose is to store citizen data and allow for easy re-submission of requests without re-entering data, facilitating periodic desludging.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000192",
+      "source": "frs_smart_faq.csv",
+      "module": "NMAM - Compliant Municipal Finance and Accounting",
+      "question": "validation_rule",
+      "answer": "The mode of collection for remittances is determined by the configurable settings in the system, allowing for flexibility in payment processing.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000193",
+      "source": "frs_smart_faq.csv",
+      "module": "NMAM - Compliant Municipal Finance and Accounting",
+      "question": "validation_rule",
+      "answer": "Budget re-appropriations allow for the reallocation of funds within a budget, enabling the municipality to adapt to changing financial circumstances.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000194",
+      "source": "frs_smart_faq.csv",
+      "module": "NMAM - Compliant Municipal Finance and Accounting",
+      "question": "validation_rule",
+      "answer": "The capitalization of an asset is triggered when the asset's cost exceeds a predetermined threshold, as specified in the system's configuration.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000195",
+      "source": "frs_smart_faq.csv",
+      "module": "NMAM - Compliant Municipal Finance and Accounting",
+      "question": "validation_rule",
+      "answer": "Contra entries are used to record the offsetting of transactions, ensuring that the financial records accurately reflect the municipality's financial position.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000196",
+      "source": "frs_smart_faq.csv",
+      "module": "NMAM - Compliant Municipal Finance and Accounting",
+      "question": "validation_rule",
+      "answer": "Statutory deductions are mandatory, as required by law, whereas non-statutory deductions are optional and may be imposed by the municipality.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000197",
+      "source": "frs_smart_faq.csv",
+      "module": "NMAM - Compliant Municipal Finance and Accounting",
+      "question": "validation_rule",
+      "answer": "The functional requirements outline the system's capabilities and functionalities, ensuring that it meets the municipality's financial management needs.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000198",
+      "source": "frs_smart_faq.csv",
+      "module": "NMAM - Compliant Municipal Finance and Accounting",
+      "question": "validation_rule",
+      "answer": "Configuring masters allows the municipality to customize the system's settings, ensuring that it accurately reflects their financial management practices.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000199",
+      "source": "frs_smart_faq.csv",
+      "module": "NMAM - Compliant Municipal Finance and Accounting",
+      "question": "validation_rule",
+      "answer": "Detailed codes enable the municipality to categorize and track financial transactions accurately, facilitating financial analysis and reporting.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000200",
+      "source": "frs_smart_faq.csv",
+      "module": "NMAM - Compliant Municipal Finance and Accounting",
+      "question": "validation_rule",
+      "answer": "Viewing and modifying deductions allows the municipality to monitor and adjust their deduction policies, ensuring compliance with statutory requirements and internal policies.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000201",
+      "source": "frs_smart_faq.csv",
+      "module": "NMAM - Compliant Municipal Finance and Accounting",
+      "question": "validation_rule",
+      "answer": "Viewing and modifying contractor information enables the municipality to accurately track payments and maintain a record of their contractual obligations.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000202",
+      "source": "frs_smart_faq.csv",
+      "module": "NMAM - Compliant Municipal Finance and Accounting",
+      "question": "validation_rule",
+      "answer": "Viewing and modifying supplier information allows the municipality to accurately track payments and maintain a record of their procurement activities.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000203",
+      "source": "frs_smart_faq.csv",
+      "module": "NMAM - Compliant Municipal Finance and Accounting",
+      "question": "validation_rule",
+      "answer": "Viewing and modifying fund information enables the municipality to accurately track financial transactions and maintain a record of their financial resources.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000204",
+      "source": "frs_smart_faq.csv",
+      "module": "NMAM - Compliant Municipal Finance and Accounting",
+      "question": "validation_rule",
+      "answer": "Viewing and modifying scheme and sub-scheme information allows the municipality to accurately track financial transactions and maintain a record of their programmatic activities.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000205",
+      "source": "frs_smart_faq.csv",
+      "module": "NMAM - Compliant Municipal Finance and Accounting",
+      "question": "validation_rule",
+      "answer": "Viewing and modifying function information enables the municipality to accurately track financial transactions and maintain a record of their organizational activities.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000206",
+      "source": "frs_smart_faq.csv",
+      "module": "NMAM - Compliant Municipal Finance and Accounting",
+      "question": "validation_rule",
+      "answer": "Viewing and modifying subledger configuration allows the municipality to customize the system's settings, ensuring that it accurately reflects their financial management practices.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000207",
+      "source": "frs_smart_faq.csv",
+      "module": "NMAM - Compliant Municipal Finance and Accounting",
+      "question": "validation_rule",
+      "answer": "Viewing and modifying bank information enables the municipality to accurately track financial transactions and maintain a record of their banking activities.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000208",
+      "source": "frs_smart_faq.csv",
+      "module": "NMAM - Compliant Municipal Finance and Accounting",
+      "question": "validation_rule",
+      "answer": "Viewing and modifying purchase order information allows the municipality to accurately track procurement activities and maintain a record of their contractual obligations.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000209",
+      "source": "frs_smart_faq.csv",
+      "module": "NMAM - Compliant Municipal Finance and Accounting",
+      "question": "validation_rule",
+      "answer": "Viewing and modifying work order information enables the municipality to accurately track project activities and maintain a record of their operational activities.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000210",
+      "source": "frs_smart_faq.csv",
+      "module": "NMAM - Compliant Municipal Finance and Accounting",
+      "question": "validation_rule",
+      "answer": "Transactions enable the municipality to record financial events, such as payments and receipts, and maintain a record of their financial activities.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000211",
+      "source": "frs_smart_faq.csv",
+      "module": "E-Waste Management",
+      "question": "validation_rule",
+      "answer": "Citizen must have successfully registered and authenticated to access their personalized profile.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000212",
+      "source": "frs_smart_faq.csv",
+      "module": "E-Waste Management",
+      "question": "process",
+      "answer": "The primary purpose of the E-Waste Collection Request feature is to enable citizens to request the collection of e-waste from their households.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000213",
+      "source": "frs_smart_faq.csv",
+      "module": "E-Waste Management",
+      "question": "document_requirement",
+      "answer": "Citizens can add the following products to their E-Waste Collection Request: AC, CPU, VGA Cable, Wires, Monitor, Keyboard, I Phone, Mouse, Printer, Power Cable, Scanner, etc.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000214",
+      "source": "frs_smart_faq.csv",
+      "module": "E-Waste Management",
+      "question": "comparison",
+      "answer": "The quantity of products provided by the citizen affects the price of the E-Waste Collection Request, which will change accordingly.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000215",
+      "source": "frs_smart_faq.csv",
+      "module": "E-Waste Management",
+      "question": "process",
+      "answer": "The price of the E-Waste Collection Request is calculated automatically based on the product selection.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000216",
+      "source": "frs_smart_faq.csv",
+      "module": "E-Waste Management",
+      "question": "document_requirement",
+      "answer": "There is no maximum limit on the number of products that can be added to a single E-Waste Collection Request.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000217",
+      "source": "frs_smart_faq.csv",
+      "module": "E-Waste Management",
+      "question": "process",
+      "answer": "Citizens can remove products from their E-Waste Collection Request by selecting the \"Remove\" option.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000218",
+      "source": "frs_smart_faq.csv",
+      "module": "E-Waste Management",
+      "question": "document_requirement",
+      "answer": "Citizens must provide the following information to complete the Owners Information Form: Full Name, Contact Number, Locality, Vendor, and Address details.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000219",
+      "source": "frs_smart_faq.csv",
+      "module": "E-Waste Management",
+      "question": "document_requirement",
+      "answer": "The Owners Full Name field must be filled in.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000220",
+      "source": "frs_smart_faq.csv",
+      "module": "E-Waste Management",
+      "question": "document_requirement",
+      "answer": "The Owners Contact Number field must be a valid mobile number.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000221",
+      "source": "frs_smart_faq.csv",
+      "module": "E-Waste Management",
+      "question": "document_requirement",
+      "answer": "The Locality field must be filled in.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000222",
+      "source": "frs_smart_faq.csv",
+      "module": "E-Waste Management",
+      "question": "document_requirement",
+      "answer": "Additional address details are optional.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000223",
+      "source": "frs_smart_faq.csv",
+      "module": "E-Waste Management",
+      "question": "process",
+      "answer": "Citizens must choose a listed/empanelled vendor from the available options.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000224",
+      "source": "frs_smart_faq.csv",
+      "module": "E-Waste Management",
+      "question": "process",
+      "answer": "A \"Request ID\" or \"Application Number\" will be generated after submitting the Owners Information Form.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000225",
+      "source": "frs_smart_faq.csv",
+      "module": "E-Waste Management",
+      "question": "document_requirement",
+      "answer": "The Request List page displays the following information: Request qID/Application Number, Quantity, Amount, Date of Creation, and Status.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000226",
+      "source": "frs_smart_faq.csv",
+      "module": "E-Waste Management",
+      "question": "process",
+      "answer": "A pop-up window will appear with additional details.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000227",
+      "source": "frs_smart_faq.csv",
+      "module": "E-Waste Management",
+      "question": "process",
+      "answer": "The Vendor Login feature allows vendors to check orders received from citizens or departments.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000228",
+      "source": "frs_smart_faq.csv",
+      "module": "E-Waste Management",
+      "question": "document_requirement",
+      "answer": "The Orders page displays the following information: Request ID/Application ID, Quantity, Total Amount, Date of creation, Status, and an Action button.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000229",
+      "source": "frs_smart_faq.csv",
+      "module": "E-Waste Management",
+      "question": "document_requirement",
+      "answer": "The following action buttons are available for vendors: View more information, Verify Product, and Send Pick-up Alert.",
+      "active": true
+    },
+    {
+      "code": "frs_smart_faq.csv_00000230",
+      "source": "frs_smart_faq.csv",
+      "module": "E-Waste Management",
+      "question": "document_requirement",
+      "answer": "The View More Information pop-up screen displays the product details list and contact information with the Request ID or Application Number.",
+      "active": true
+    }
+  ]
+}

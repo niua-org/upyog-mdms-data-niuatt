@@ -1,0 +1,1998 @@
+{
+  "tenantId": "pg",
+  "moduleName": "VoiceBot",
+  "UpyogFAQ": [
+    {
+      "code": "UpyogFAQ.csv_00000001",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "Who is your developer?",
+      "answer": "I was developed under the National Urban Digital Mission (NUDM).",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000002",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "What is the UPYOG platform?",
+      "answer": "UPYOG, or the Urban Platform for deliverY of Online Governance, is a national reference platform created to improve municipal service delivery across India. It supports digital transformation by providing a central system for services such as property tax, trade licenses, and grievance redressal.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000003",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "What services are available on the UPYOG platform?",
+      "answer": "UPYOG offers the following services/modules: Property Tax, Fire NOC, Building Plan Approval System, Trade License, Accounting & Finance, Water & Sewerage, Asset Management, Pet Registration, Street Vendors Management, Community Hall/Venue Booking, Waste Management (C&D), Waste Management (E-Waste), Waste Management (Desludging), Advertisement/Hoardings, All Citizen Request, User Charges/Misc. Collection/Chalans, Municipal Grievance Redressal, Birth & Death, Door to Door Services, GIS Service, Estate Management, Certificates & NDC/Permissions - All Kinds, Livelihood Services, Council Resolution/Participatory Governance, Solid Waste Management, Works Management.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000004",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "How can a state adopt UPYOG?",
+      "answer": "States can adopt UPYOG through three models: Greenfield (for states without e-governance), Brownfield (integrating existing systems), and Mature States (using standards-compliant APIs for data reporting). Each model is designed to suit different levels of digital readiness.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000005",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "Who manages the UPYOG program?",
+      "answer": "The Ministry of Housing and Urban Affairs sponsors UPYOG under the National Urban Digital Mission, with the National Institute of Urban Affairs as the anchor institution. State Program Directorates and Program Monitoring Units help oversee implementation at state and local levels.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000006",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "How does UPYOG support transparency?",
+      "answer": "UPYOG supports transparency through centralized data management, digital reporting standards, and open APIs. It enables states and urban local bodies to deliver services with accountability and easy citizen access to information.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000007",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "Is there a way to access UPYOG data for research?",
+      "answer": "Yes, UPYOG allows authorized access to aggregated data across states, enabling research and analysis to support urban policy development and service improvement.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000008",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "What technologies does UPYOG use?",
+      "answer": "UPYOG uses modern technologies like open APIs, cloud-based infrastructure, and a microservices architecture to provide scalable and adaptable solutions for urban governance.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000009",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "How does UPYOG help with property tax collection?",
+      "answer": "The UPYOG platform includes a module for property tax assessment and collection, enabling urban local bodies to streamline tax calculations, billing, and payments for citizens.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000010",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "Can UPYOG handle grievance redressal?",
+      "answer": "Yes, UPYOG includes a module for grievance redressal, allowing citizens to report issues and track resolution status through the platform, promoting accountability and efficiency.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000011",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "Is UPYOG accessible on mobile devices?",
+      "answer": "Yes, UPYOG is designed to be mobile-responsive, allowing citizens and administrators to access services and manage tasks from smartphones and tablets.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000012",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "What is the role of ULBs in UPYOG?",
+      "answer": "For Urban Local Bodies (ULBs) data for property tax, water and sewerage connections can be analysed through the platform.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000013",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "How does UPYOG improve citizen experience?",
+      "answer": "UPYOG enhances citizen experience by making services accessible online, reducing the need for in-person visits, and providing a single portal for various services, thus improving convenience and transparency.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000014",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "Does UPYOG support multiple languages?",
+      "answer": "UPYOG is designed to be adaptable to multiple languages, making it accessible to citizens across diverse linguistic backgrounds.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000015",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "How does UPYOG handle data privacy?",
+      "answer": "UPYOG adheres to strict data privacy and security standards, ensuring that citizen data is protected and only accessible to authorized personnel.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000016",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "How can a citizen pay their property tax on UPYOG?",
+      "answer": "Citizens can log into the UPYOG portal, navigate to the Property Tax module, enter property details, view the bill, and make payments using available digital payment options.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000017",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "Can UPYOG integrate with existing state systems?",
+      "answer": "Yes, UPYOG can integrate with existing state systems using APIs, allowing states to retain their existing solutions while reporting data to the national dashboard.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000018",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "What kind of reports can be generated from UPYOG?",
+      "answer": "UPYOG allows urban local bodies to generate reports on revenue collection, application processing, service timelines, and other key performance metrics for strategic decision-making.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000019",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "How does UPYOG assist in water and sewerage management?",
+      "answer": "UPYOG has a dedicated module for water and sewerage services, enabling citizens to apply for connections, pay bills, and track usage efficiently.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000020",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "What is the purpose of the National Urban Digital Mission?",
+      "answer": "The National Urban Digital Mission aims to create a robust digital infrastructure for urban India, supporting the digital transformation of municipal governance and improving urban service delivery through platforms like UPYOG.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000021",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "How can urban local bodies monitor service efficiency with UPYOG?",
+      "answer": "Urban local bodies can use UPYOG’s analytics dashboard to monitor service delivery timelines, application processing efficiency, and citizen satisfaction levels.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000022",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "Does UPYOG offer training for ULB officials?",
+      "answer": "Yes, UPYOG provides training modules for ULB officials, helping them understand how to use the platform effectively and deliver services efficiently.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000023",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "Can citizens track the status of their applications on UPYOG?",
+      "answer": "Yes, citizens can log into UPYOG to track the status of their applications for services like property tax, trade licenses, and grievances in real-time.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000024",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "How does UPYOG contribute to India's Smart Cities Mission?",
+      "answer": "UPYOG supports the Smart Cities Mission by providing a unified digital platform for urban governance, aligning with goals of efficient service delivery, transparency, and enhanced citizen experience.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000025",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "Is UPYOG a free platform?",
+      "answer": "UPYOG is free for citizens to access, allowing them to avail various municipal services online. ULBs may have separate agreements for system setup and maintenance.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000026",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "What is the role of NIUA in UPYOG?",
+      "answer": "The National Institute of Urban Affairs (NIUA) is the anchor institution for UPYOG, supporting implementation, training, and continuous improvement of the platform.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000027",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "Does UPYOG provide insights on revenue collection?",
+      "answer": "Yes, UPYOG’s analytics dashboard includes insights on revenue collection, helping urban local bodies assess performance and identify areas for improvement.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000028",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "How are issues like water bill discrepancies handled on UPYOG?",
+      "answer": "Citizens can report issues like water bill discrepancies through the grievance module, and the relevant department will address the issue promptly.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000029",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "Can UPYOG help in identifying service gaps?",
+      "answer": "Yes, UPYOG’s data analytics and reporting capabilities help urban local bodies identify service gaps and focus on improving areas where service delivery is lagging.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000030",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "How often is UPYOG data updated?",
+      "answer": "UPYOG data is updated in real-time as urban local bodies process applications, payments, and other transactions, providing up-to-date insights for both citizens and administrators.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000031",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "How can UPYOG support urban policy-making?",
+      "answer": "UPYOG provides a data-driven approach to urban governance, enabling policy-makers to analyze trends, citizen feedback, and performance metrics to shape effective urban policies.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000032",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "What are the benefits of UPYOG for small towns?",
+      "answer": "UPYOG provides a standardized digital infrastructure for municipal governance, allowing small towns to access advanced technology solutions for better service delivery without high costs.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000033",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "Does UPYOG work offline?",
+      "answer": "UPYOG is primarily an online platform; however, data caching and certain offline features are being explored to support areas with intermittent connectivity.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000034",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "Can private organizations access UPYOG?",
+      "answer": "Currently, UPYOG is meant for government entities and public use. However, collaborations for research or public services may be considered on a case-by-case basis.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000035",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "How secure is UPYOG?",
+      "answer": "UPYOG employs stringent security measures including encryption, secure APIs, and compliance with data protection regulations to ensure secure and reliable operations.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000036",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "Can I register a new business on UPYOG?",
+      "answer": "Yes, UPYOG provides a Trade License module where you can apply for and track the status of business registrations in participating cities.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000037",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "Is there a helpline for UPYOG?",
+      "answer": "Yes, a dedicated helpline and support channels are available for UPYOG users, including guides, FAQs, and contact details for assistance.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000038",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "How does UPYOG ensure timely service delivery?",
+      "answer": "UPYOG includes timelines and service tracking for each module, helping officials manage and citizens track applications to ensure timely delivery.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000039",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "Can UPYOG be customized for different states?",
+      "answer": "Yes, UPYOG is highly customizable, allowing states to adapt specific modules to meet local requirements and regulations while maintaining core functionalities.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000040",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "What type of citizen feedback is collected on UPYOG?",
+      "answer": "Citizens can submit feedback on service quality, response times, and platform usability, which helps in continuous improvement of UPYOG services.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000041",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "Does UPYOG support digital payments?",
+      "answer": "UPYOG supports various digital payment methods, making it easier for citizens to pay for services like property tax and water bills online.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000042",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "Can UPYOG track urban planning metrics?",
+      "answer": "While UPYOG primarily focuses on service delivery, data collected can support urban planning and policy decisions based on service demand and citizen needs.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000043",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "How are complaints managed on UPYOG?",
+      "answer": "Complaints are assigned to the relevant department through the grievance redressal module, with status updates and resolutions tracked for transparency.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000044",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "What is the user base of UPYOG?",
+      "answer": "UPYOG is available to citizens across multiple states, serving millions and supporting thousands of ULB officials for streamlined governance.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000045",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "How does UPYOG ensure fair billing?",
+      "answer": "UPYOG calculates billing based on standardized parameters, ensuring transparent and fair billing processes for all citizens.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000046",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "Hi",
+      "answer": "Hi, welcome to UPYOG, how can I help?",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000047",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "Hello",
+      "answer": "Hi, welcome to UPYOG, how can I help?",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000048",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "How to apply & pay Fire NOC?",
+      "answer": "Fire NOC issued by the respective state fire service verifies that a building is resistant or unlikely to observe any fire related accidents. By meeting certain guidelines laid down by the fire department, an applicant can obtain NOC for his residential/ commercial building.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000049",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "How do I pay my property tax?",
+      "answer": "You can pay your property tax by searching your property either with Unique Property Id / Old Property Id or with property details like mohalla, door number and owner name and using credit / debit cards, netbanking to make an online payment",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000050",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "My property details have changed. How do I make these changes online? Do I need to submit documents while making changes to my existing property details?",
+      "answer": "Currently, you will have to visit your ULB office to make these changes along with documents like ID Proof, Proof of Property Ownership and any other relevant document",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000051",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "Can I apply for a mutation of my registered property?",
+      "answer": "Yes. You can apply for Mutation online by clicking on ‘Register Property' link under Property Tax section above. Please login, search for your property and open up the details page. You can initiate Mutation process by clicking on 'Transfer Ownership’ option",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000052",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "What is the difference between Property Unique ID and Old Property ID?",
+      "answer": "Old Property Id is an Id previously given by your Local body and can be found on your old payment receipts while Property Unique Id is an Id generated by system and can be seen post searching your property on this portal. You can search your property using both Ids",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000053",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "How many MoU Signed with States/UTS",
+      "answer": "33 MoU Signed with States/UTs",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000054",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "Number of modules in UPYOG",
+      "answer": "14",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000055",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "How many ULBs are engaged",
+      "answer": "3280",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000056",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "How can I apply for water connection?",
+      "answer": "To apply for water connection you can enter information like property id , name and mobile number with address.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000057",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "Can I apply for water and sewerage services on UPYOG?",
+      "answer": "Yes, UPYOG provides a Water & Sewerage module where citizens can apply for new connections, pay bills, and manage their accounts.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000058",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "What is a Trade License?",
+      "answer": "A Trade License is a legal document issued by local municipal authorities that permits individuals or companies to conduct specific business activities within a particular area.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000059",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "Why do I need a Trade License?",
+      "answer": "A Trade License ensures that your business operates legally and complies with local laws. It also helps maintain public health and safety by regulating commercial activities.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000060",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "What is the purpose of an Online Citizen Service Delivery Portal for Trade Licenses?",
+      "answer": "The portal aims to provide citizens with a convenient, transparent, and efficient way to apply for, renew, and manage their Trade Licenses online without visiting municipal offices.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000061",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "How can I apply for a Trade License through the portal?",
+      "answer": "You can apply by registering on the portal, filling out the application form, uploading required documents, and paying the applicable fees. Upon successful submission, your application will be reviewed by the relevant municipal authorities.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000062",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "What documents are required for a Trade License application?",
+      "answer": "Documents you need:\nProof of identity (Aadhaar Card, PAN Card)\nProof of business address (electricity bill, property tax receipt)\nNo Objection Certificate (NOC) from property owner\nBusiness incorporation certificate (if applicable)\nOther documents specific to your trade.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000063",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "Can I track the status of my application online?",
+      "answer": "Yes, the portal allows you to track your application status using your application reference number.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000064",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "How can I renew my Trade License?",
+      "answer": "To renew, log in to the portal, access the renewal section, provide the required details, pay the renewal fees, and submit the request.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000065",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "Can I update my Trade License details?",
+      "answer": "Yes, the portal allows for modifications. You will need to provide supporting documents for any changes.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000066",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "How can I pay the application/renewal fee?",
+      "answer": "Fees can be paid online via credit/debit cards, net banking, or UPI on the portal.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000067",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "Are there penalties for late payments?",
+      "answer": "Yes, late payments may incur additional charges as per municipal regulations.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000068",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "What should I do if my application is rejected?",
+      "answer": "Review the rejection reason provided in the portal. Address the issues and reapply with the correct details or documents.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000069",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "Who can I contact for assistance with the portal?",
+      "answer": "The portal typically provides a helpdesk or support contact details for queries and technical support.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000070",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "Is a Trade License transferable?",
+      "answer": "Yes, but the transfer process varies by municipality. Contact the local municipal authority for guidance.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000071",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "What are the consequences of operating without a Trade License?",
+      "answer": "Operating without a Trade License can lead to fines, business closure, or legal actions as per local laws.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000072",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "What is BPA?",
+      "answer": "Building Plan Approval (BPA) is a module that allows stakeholders to submit building plans for approval by the concerned Urban Local Bodies (ULBs). It ensures that the construction or renovation of buildings complies with municipal regulations.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000073",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "What is eDCR Scrutiny?",
+      "answer": "eDCR (Electronic Development Control Regulation) Scrutiny is the automated process of scrutinizing building plans based on predefined development control rules. This ensures that the submitted plans comply with local building regulations and standards.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000074",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "What does the online submission process involve?",
+      "answer": "The online submission process involves submitting applications for building permits and occupancy certificates through the BPA portal. This includes uploading required documents, filling out application forms, and paying applicable fees online.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000075",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "What is document scrutiny?",
+      "answer": "Document Scrutiny refers to the verification of all documents uploaded by the stakeholder or citizen. ULB officials check for accuracy, completeness, and compliance with regulations before forwarding the application to the next stage.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000076",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "What is a field inspection report?",
+      "answer": "A Field Inspection Report is a document prepared by the Field Inspector (FI) after inspecting the construction site. It includes details about the site's compliance with the approved building plan and other relevant observations.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000077",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "How do I pay fees and generate permits online?",
+      "answer": "You can pay fees online through the BPA portal. Once the payment is made, you can generate and download the building permit order and occupancy certificate directly from the portal.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000078",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "How can I track the status of my application?",
+      "answer": "You can track the status of your application through the BPA portal via Login. You will receive real-time updates via email and SMS about the progress of your application.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000079",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "What are configurable workflows?",
+      "answer": "Configurable Workflows allow the BPA module to be customized to suit the specific requirements of different states or ULBs. This means the process flow can be adjusted based on local regulations and needs.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000080",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "How is the building plan approval fee calculated?",
+      "answer": "Auto Fee Calculation ensures that the applicable fees for building plan approval are calculated automatically based on the details provided in the submitted building plan and local fee structures.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000081",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "What happens if my application is sent back or rejected?",
+      "answer": "ULB officials can send applications back to citizens for corrections or reject applications if they do not meet the required standards. The reasons for rejection will be communicated, and you can make the necessary corrections and resubmit the application",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000082",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "What is the role of the NOC department in the BPA process?",
+      "answer": "The BPA module integrates with the NOC (No Objection Certificate) department to verify and update NOC details required for the building plan approval. This ensures all necessary clearances from relevant authorities are in place.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000083",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "Who are Citizens in the BPA module?",
+      "answer": "Citizens represent individuals, groups, and communities who are the building owners or occupants. They can view building permit applications submitted by stakeholders or architects, request changes, approve applications, and make payments.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000084",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "How can a citizen register new stakeholders?",
+      "answer": "To register stakeholders:\n\nSelect the language to proceed.\nSelect your location.\nNavigate to the Building Plan Approval (BPA) option.\nClick on \"Register as a Stakeholder\".\nEnter your mobile number and the OTP received.\nProvide necessary documents and fill in the application form.\nSelect the appropriate license type and fill in personal and address details.\nUpload the required documents.\nReview the application details and submit.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000085",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "What is the process to view the application status?",
+      "answer": "To view application status:\n\nClick on \"View applications by Citizen\".\nThe \"My Applications\" screen will list all applications submitted by stakeholders on behalf of the citizen.\nThe application details will display the status of each application.\nThe \"Application Timeline\" shows past actions completed for the application.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000086",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "How can a citizen request edits or approve applications?",
+      "answer": "To request edits or approve applications:\n\nClick on \"View Applications by Citizen\".\nClick on the \"View Details\" button for the relevant application.\nReview the details submitted in the application.\nClick on the \"Take Action\" button.\nIf changes are required, click \"Send to Architect\" and provide comments and supporting documents.\nTo approve, click \"Approve\", provide any comments, and submit.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000087",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "How can a citizen make a payment/ Steps to make a payment",
+      "answer": "To make a payment:\n\nClick on the \"View Details\" button for the application.\nClick on \"Take Action\" and then the \"Pay\" button.\nThe \"Payment Collection Details\" panel will display the total amount payable.\nSelect the payment method, enter payment details, and submit.\nA payment success acknowledgement message will display along with the Payment Receipt No.\nClick on \"Download / View Receipt\" to view or download the receipt, or click on the \"Print\" icon.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000088",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "What roles do stakeholders play in the BPA module?",
+      "answer": "Stakeholders represent registered builders, architects, town planners, engineers, or supervisors. They can:\n\nRegister as stakeholders\nSubmit plans for UPYOG-DCR scrutiny\nApply for building permits for new construction\nApply for occupancy certificates for new buildings",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000089",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "How do stakeholders submit for UPYOG-DCR Scrutiny?",
+      "answer": "To submit for UPYOG-DCR Scrutiny:\n\nNavigate to the eDCR Scrutiny menu card on the screen.\nClick on \"Plan scrutiny for new construction\".\nSelect the applicable city, enter the applicant name, and upload the plans and diagrams.\nClick \"Submit\" to submit the plans for scrutiny.\nNote the eDCR Scrutiny Number for future reference",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000090",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "How do stakeholders apply for building permits for new construction?",
+      "answer": "To apply for building permits for new construction:\n\nStakeholders can apply once the eDCR Scrutiny is approved. Navigate to the \"Building Plan Permit New Construction\" option in the Building Plan Approval card to begin the process.\n\nClick on \"Building Plan Permit New Construction\".\nEnter the eDCR Scrutiny Number to fetch details.\nProvide holding number, land registration details, location details, owner details, and upload required documents.\nReview the application and send it to the citizen for action.\nThe citizen will then pay the fee and submit the application for processing",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000091",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "What happens if an application is rejected during scrutiny?",
+      "answer": "If an application is rejected:\n\nThe system will display a failure message with the reasons for rejection.\nMake the necessary changes and resubmit the application for scrutiny.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000092",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "How do stakeholders apply for an occupancy certificate for new construction?",
+      "answer": "To apply for an occupancy certificate:\n\nClick on \"OC for New Construction\".\nEnter the eDCR Scrutiny Number to fetch building and application details.\nProvide holding number, land registration details, location details, owner details, and upload required documents.\nReview the application and submit.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000093",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "What documents are required for the building plan permit?",
+      "answer": "A list of required documents will be provided when you start the application process. Make sure to have these documents ready for upload.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000094",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "How do I enter the eDCR Scrutiny Number?",
+      "answer": "Enter the eDCR Scrutiny Number in the designated field to fetch the scrutiny details automatically.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000095",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "What if I don't have the Holding Number and Land Registration Details?",
+      "answer": "You can click on the \"Skip and Continue\" button to proceed without entering these details initially.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000096",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "What location details are required?",
+      "answer": "You need to provide the City, Street Name, and Landmark details for the proposed construction site.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000097",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "What owner details need to be entered?",
+      "answer": "Enter the name and contact information of the property owner",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000098",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "Which documents need to be uploaded?",
+      "answer": "Required documents typically include:\n\nBuilding Plan\nSite Plan\nOwnership Documents\nStructural Safety Certificate\nVarious NOCs (No Objection Certificates) and et al",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000099",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "How do I enter NOC details?",
+      "answer": "Enter the required NOC details obtained from relevant authorities. Make sure all necessary NOCs are included.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000100",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "What should I do before submitting the application?",
+      "answer": "Review all application details to ensure accuracy and completeness before submitting the application to the citizen for action.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000101",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "What happens after submitting the application to the citizen?",
+      "answer": "Citizen gives undertaking as per rules & regulations and makes payment for the application",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000102",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "How do I track the status of my application?",
+      "answer": "After submission, a reference number will be provided for tracking the status of your application. This reference number will also be shared with the applicant on their registered mobile number.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000103",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "What is the role of a Document Verifier (DV)?",
+      "answer": "The DV is responsible for verifying required and supporting documents uploaded by the citizen or stakeholder with building permit or occupancy certificate applications. If the documents meet the requirements, the DV forwards the application to the Field Inspector for further review. Otherwise, the application is sent back to the citizen for corrections or is rejected.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000104",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "What actions can a DV take?",
+      "answer": "Send applications back to citizens\nReject or revoke applications\nVerify and forward applications",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000105",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "How does a DV send an application back to the citizen?",
+      "answer": "Click on the BPA Inbox on the home screen.\nClick on the Application No.  in the list of applications or search for the application.\nOpen the application and review the details and documents.\nClick on the \"Take Action\" button and then \"Send Back to Citizen\" if documents are missing or do not meet requirements.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000106",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "How does a DV reject an application?",
+      "answer": "Search and open the application using the Application No. or other search parameters.\nReview the details and documents.\nClick on the \"Take Action\" button and then \"Reject\" if the documents or information are inaccurate.\nProvide reasons for rejection in the Comments section and upload supporting documents if necessary.\nClick on the \"Reject\" button.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000107",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "How can applications be revoked?",
+      "answer": "Applications can be revoked by the DV, Field Inspector, or NOC Verifier if any anomalies are detected during verification.\nClick on the \"Revocate\" button, provide the reason for revocation in the Comments field, attach supporting documents, and click on \"Revocate\".",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000108",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "How does a DV verify and forward an application?",
+      "answer": "Search and open the application using the Application No. or other search parameters.\nReview the details and documents.\nClick on the \"Take Action\" button and then \"Forward\" if all documents are satisfactory.\nSelect the applicable Assignee Name, provide additional information in the Comments section, attach supporting documents, and click on \"Forward\".",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000109",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "What is the role of a Field Inspector (FI)?",
+      "answer": "The FI is responsible for conducting field inspections of the construction site and premises. They prepare inspection reports based on defined inspection parameters.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000110",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "What actions can a FI take?",
+      "answer": "Prepare inspection reports\nSend applications back to citizens\nReject applications\nRevoke applications\nForward applications",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000111",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "How does a FI prepare an inspection report?",
+      "answer": "Click on the Application No. hyperlink in the employee Inbox or search for the application.\nOpen the application and review the details.\nEnter the Inspection Date and Time, complete the Inspection Checklist, and provide remarks.\nSelect the Document Type for each listed document and upload the relevant files.\nClick on \"+Add Another Field Inspection Report\" if needed.\nClick on the \"Take Action\" button once the review is complete.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000112",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "How does a FI reject an application?",
+      "answer": "Click on the \"Reject\" button if the documents or information are inaccurate.\n\nProvide reasons for rejection in the Comments section, upload supporting documents if necessary, and click on \"Reject",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000113",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "How does a FI forward an application?",
+      "answer": "Review the application details and documents.\n\nClick on the \"Take Action\" button and then \"Forward\" if all documents are satisfactory.\n\nSelect the applicable Assignee Name, provide additional information in the Comments section, attach supporting documents, and click on \"Forward\".",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000114",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "What is the role of a NOC Verifier?",
+      "answer": "Verify NOC Documents: Checks no-objection permissions from civic authorities for building construction.\n\nForward Applications: Sends compliant applications to the BPA Approver.\n\nSend Back to Citizens: Returns applications with missing details to citizens.\n\nReject/Revocate Applications: Rejects or revokes non-compliant applications.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000115",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "What actions can a NOC Verifier take on an application?",
+      "answer": "Send Back to Citizens: For incomplete or missing details.\n\nReject/Revocate: For non-compliant applications.\n\nForward: To the BPA Approver for compliant applications.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000116",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "How does a NOC Verifier send an application back to a citizen?",
+      "answer": "Access BPA Inbox: Click on the BPA Inbox on the home screen.\n\nSearch Application: Use Application No. or search parameters.\n\nReview Application: Check details and NOC documents.\n\nTake Action: Click 'Send Back to Citizen', add comments, and upload any supporting documents.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000117",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "What happens if the NOC documents do not meet the requirements?",
+      "answer": "Send Back: Application returned to citizen for corrections.\n\nUpload Documents: NOC Verifier may upload documents on behalf of authorities.\n\nReject/Revoke: Application can be rejected or revoked.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000118",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "Can the NOC Verifier upload documents on behalf of the NOC issuing authority?",
+      "answer": "Yes: NOC Verifier can upload documents for authorities like Fire or Airport.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000119",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "What is the next step after the NOC Verifier forwards the application?",
+      "answer": "Review by BPA Approver: Forwarded applications are reviewed by the BPA Approver",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000120",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "What should a NOC Verifier do if they need to search for a specific application?",
+      "answer": "Use Search Parameters: Enter Application No. or other criteria in the BPA Inbox search bar.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000121",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "How does a NOC Verifier forward an application?",
+      "answer": "Verify Details: Ensure all information and documents are satisfactory.\n\nVerify and Forward: Click the Verify and Forward button.\n\nSelect Assignee: Choose the next phase verifier and provide additional comments.\n\nUpload Documents: Click on the Choose File button to upload any supporting documents.\n\nForward: Click the Verify and Forward button.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000122",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "What is the role of a BPA Approver?",
+      "answer": "Approve/Reject Applications: Responsible for final approval or rejection of building permits or occupancy certificates.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000123",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "How does a BPA Approver Approve/Reject an application?",
+      "answer": "Access Inbox: Click on the BPA or OBPS Inbox.\n\nSearch Application: Enter Application No. or other search parameters.\n\nReview Application: Check details and uploaded documents.\n\nTake Action: Click the Take Action button.\n\nProvide Comments: Add any comments and upload supporting documents if necessary.\n\nApprove/Reject : Click the Approve/Reject  button to finalize approval.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000124",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "What is desludging service/faecal sludge management (FSM)",
+      "answer": "This service involves the removal of accumulated faecal sludge from on-site sanitation systems such as septic tanks and pit latrines. Specialized equipment like vacuum trucks are used to safely extract and transport the sludge to treatment facilities\n\nThe Faecal Sludge comes from on-site sanitation systems such as pit latrines, non-sewered public ablution blocks, septic tanks, aqua privies, and dry toilets. Faecal sludge management (FSM) includes the safe storage, collection, transport, treatment and end-use or disposal of faecal sludge and septage. ncludes the safe storage, collection, transport, treatment and end-use or disposal of faecal sludge and septage.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000125",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "Why is desludging necessary?",
+      "answer": "Desludging prevents overflow and leakage, reducing health risks and environmental contamination.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000126",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "What is the sanitation value chain?",
+      "answer": "The sanitation value chain is a series of stages for managing the sludge from onsite sanitation systems. These systems treat or store excreta close to where it's generated. The sanitation value chain includes the following stages: \n\n1. Containment \n2. Storage \n3. Emptying \n4. Transport \n5. Treatment \n6. Disposal or reuse",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000127",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "How often should septic tanks be desludged?",
+      "answer": "The frequency of desludging depends on factors such as the number of occupants, usage patterns, and tank size. Generally, it is recommended to desludge septic tanks every 2-3 years.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000128",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "Who should be responsible for desludging services?",
+      "answer": "Local authorities, municipalities, or private service providers can be responsible for providing desludging services. It's advisable to check with your local authorities for specific regulations and service providers.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000129",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "What are the signs that a septic tank needs to be desludged?",
+      "answer": "Signs include: \n\n1. Slow-draining drains \n2. Gurgling sounds from toilets \n3. Foul odors coming from drains or septic tank",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000130",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "How can I find a reliable desludging service provider?",
+      "answer": "You can check with your local municipality or search online for certified and licensed desludging service providers. Look for reviews and recommendations from other customers.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000131",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "What is the cost of desludging services?",
+      "answer": "The cost of desludging services can vary depending on factors such as the size of the septic tank, the amount of sludge to be removed, and the location. It's best to contact local service providers for accurate pricing information.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000132",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "What happens to the sludge after it's removed?",
+      "answer": "The removed sludge is typically transported to a sewage treatment plant (STP) for proper treatment and disposal. In some cases, it may be treated on-site using appropriate techniques.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000133",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "Are there any government subsidies or schemes for desludging services?",
+      "answer": "Some governments may offer subsidies or incentives for desludging services. It's advisable to check with your local authorities for any specific programs or schemes.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000134",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "What precautions should be taken during and after desludging?",
+      "answer": "To ensure safety, it's recommended to avoid using water in the house during the desludging process. After the process, flush the toilets multiple times to clear any remaining sludge.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000135",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "How do I track my desludging request?",
+      "answer": "You can track your request using the application number on the Desludging/FSM module or by contacting your ULB helpline.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000136",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "Can I schedule a desludging service in advance?",
+      "answer": "Yes, the Desludging/FSM module allows for scheduling services based on your preferred date and time.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000137",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "Is there a rebate for slum properties?",
+      "answer": "Yes, properties registered under slum areas are eligible for rebates as per ULB policies.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000138",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "How can I provide feedback on the service?",
+      "answer": "After the service, you can provide ratings and feedback through the Desludging/FSM module or your ULB’s feedback mechanism.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000139",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "What is property tax?",
+      "answer": "Property tax is a tax levied on real estate by the local municipal authority, based on the property's value.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000140",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "Who is required to pay property tax?",
+      "answer": "Property tax must be paid by the owner of the property, whether residential, commercial, or industrial.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000141",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "Why is property tax important?",
+      "answer": "Property tax helps fund essential municipal services such as waste management, road maintenance, and public infrastructure.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000142",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "How is property tax calculated?",
+      "answer": "Property tax is typically calculated based on factors like the property's location, size, usage type, and annual rental value or unit area system.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000143",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "When is property tax due?",
+      "answer": "Property tax is usually due annually or semi-annually, depending on the municipal corporation's policy.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000144",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "What is the UPYOG Property Tax Module?",
+      "answer": "The UPYOG Property Tax Module is an online platform designed to make property tax payment and management easy for property owners. It allows you to calculate, pay, and track your property tax digitally.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000145",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "What should I do if my property details are incorrect?",
+      "answer": "If your property details are incorrect, you can raise a grievance or correction request on the portal. Upload relevant documents, and the municipal office will review and update the records.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000146",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "What if I do not have access to the internet to pay property tax?",
+      "answer": "You can visit your nearest Urban Local Body (ULB) office to pay property tax in person. Staff members can assist you with using the platform.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000147",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "How do I register a new property for tax purposes?",
+      "answer": "You can use the \"New Property Registration\" feature on the portal to register your property. Provide necessary details and upload required documents for verification.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000148",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "Who do I contact for property tax-related issues?",
+      "answer": "Contact your local ULB office or use the \"Contact Us\" section on the UPYOG portal to raise queries or complaints.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000149",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "What details are required to pay property tax online?",
+      "answer": "You’ll need details like your property ID, assessment number, or owner information to make the payment.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000150",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "What are the accepted payment methods for property tax?",
+      "answer": "Most portals accept credit/debit cards, net banking, UPI, and mobile wallets.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000151",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "How do I check my outstanding property tax dues?",
+      "answer": "Log in to the State Property Tax Module, enter your property ID, and view your payment history and pending dues.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000152",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "Can I get a receipt for my property tax payment online?",
+      "answer": "Yes, the system generates an e-receipt after successful payment, which can be downloaded or printed.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000153",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "What should I do if the online payment fails?",
+      "answer": "Check your bank statement for a debit and retry. If the issue persists, contact customer support with your transaction ID.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000154",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "How can I reset my Property Tax Module account password?",
+      "answer": "Use the \"Forgot Password\" option on the login page and follow the instructions to reset it.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000155",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "How do I report technical issues on the portal?",
+      "answer": "Use the \"Contact Support\" section of the portal to raise a ticket or email the helpdesk.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000156",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "How is my property assessed for tax purposes?",
+      "answer": "Properties are assessed based on guidelines set by the municipal corporation, considering factors like location, size, and usage.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000157",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "What should I do if I disagree with my property tax assessment?",
+      "answer": "You can file an objection or appeal through the online portal or visit the municipal office with supporting documents.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000158",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "Can I update my property details online?",
+      "answer": "Yes, you can request updates or corrections through the Property Tax Module by uploading required documents.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000159",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "Are there any rebates or discounts on property tax?",
+      "answer": "Some municipalities offer early payment discounts, exemptions for senior citizens, or rebates for eco-friendly properties. Check your municipal corporation's policies.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000160",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "What happens if I fail to pay property tax on time?",
+      "answer": "Delayed payments may attract penalties or interest. Persistent non-payment could lead to legal action or property seizure.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000161",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "What is a Property Identification Number (PID)?",
+      "answer": "PID is a unique number assigned to each property for identification and tax purposes.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000162",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "How do I register a new property in the tax system?",
+      "answer": "You can register a new property by submitting documents like the sale deed, ownership proof, and building plan approval through the portal.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000163",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "What is the role of NIUA in property tax digitization?",
+      "answer": "NIUA supports municipalities in digitizing property tax systems to enhance transparency, efficiency, and citizen convenience.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000164",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "Can I pay property tax for multiple properties online?",
+      "answer": "Yes, you can pay for multiple properties by logging into the portal with the respective property details.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000165",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "Where can I find support for property tax-related queries?",
+      "answer": "For assistance, contact the municipal helpline or use the chatbot for instant help on the website of respective municipal corporation.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000166",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "What is the role of NIUA in property tax management?",
+      "answer": "NIUA supports municipalities in streamlining and digitizing property tax systems to improve efficiency and citizen convenience.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000167",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "How can I access historical property tax records?",
+      "answer": "Historical records can be viewed and downloaded from the Property Tax Module or by visiting your municipal office.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000168",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "Can I transfer my property tax account to another municipality?",
+      "answer": "Property tax accounts are municipality-specific. Transfer requests must be submitted to both concerned authorities.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000169",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "What should I do if I cannot find my property in the online system?",
+      "answer": "Contact the municipal authority to verify and update your property records.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000170",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "What is the grievance redressal mechanism for property tax disputes?",
+      "answer": "Disputes can be raised through the portal, helpline numbers, or by visiting the municipal office directly.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000171",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "How do I register for property tax for the first time?",
+      "answer": "You can register your property by submitting ownership documents, property dimensions, and proof of address at the municipal office or through the online portal.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000172",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "What documents are required for property tax registration?",
+      "answer": "Documents like the property deed, building approval plan, previous tax receipts (if applicable), and proof of ownership are usually required.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000173",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "Can tenants pay property tax on behalf of property owners?",
+      "answer": "Generally, property tax is the responsibility of the owner, but tenants can pay if authorized by the owner.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000174",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "How do I update my ownership details if I’ve purchased a new property?",
+      "answer": "Ownership details can be updated by submitting the sale deed and transfer documents through the portal or at the municipal office.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000175",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "What should I do if my property details are incorrect in the system?",
+      "answer": "Raise a correction request through the online portal or contact your municipal corporation with supporting documents.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000176",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "What is the deadline for paying property tax in my area?",
+      "answer": "Deadlines vary by municipal corporation. Check your municipality's official website or the Property Tax Module for details.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000177",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "Can I pay property tax in installments?",
+      "answer": "Some municipalities allow payment in installments. Check the portal or contact your local tax office for specific options.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000178",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "What are the consequences of non-payment of property tax?",
+      "answer": "Non-payment may result in penalties, interest, legal notices, or legal action by the municipal authority.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000179",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "How can I apply for a tax clearance certificate?",
+      "answer": "Apply through the online portal or visit your local municipal office with proof of payment.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000180",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "Can I pay property tax offline?",
+      "answer": "Yes, property tax can often be paid at designated municipal offices or collection centre.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000181",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "How is the annual rental value or unit area value determined?",
+      "answer": "Municipalities determine these values based on the property’s location, size, and usage category.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000182",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "Can I view the tax rate chart for my area?",
+      "answer": "Tax rate charts are usually available on the municipal corporation’s website or the State Property Tax Module.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000183",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "What factors affect my property tax rate?",
+      "answer": "Factors include property size, location, type (residential/commercial), and the amenities available in the area.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000184",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "Does property usage (residential vs. commercial) affect tax rates?",
+      "answer": "Yes, commercial properties often have higher tax rates compared to residential properties.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000185",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "Are vacant properties subject to property tax?",
+      "answer": "Some municipalities tax vacant properties, while others provide exemptions. Check your local rules.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000186",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "Who is eligible for property tax exemptions?",
+      "answer": "Eligibility varies but may include senior citizens, war widows, differently-abled individuals, and charitable organizations.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000187",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "How do I apply for a property tax exemption?",
+      "answer": "Submit an application along with supporting documents like age proof, disability certificates, or organization registration.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000188",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "What is the process for availing early payment discounts?",
+      "answer": "Discounts are automatically applied if you pay within the stipulated early-bird window. Check the portal for details.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000189",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "Are there rebates for environmentally friendly properties?",
+      "answer": "Some municipalities offer rebates for solar panels, rainwater harvesting systems, or green buildings.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000190",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "Can I get a waiver on penalties for late payment?",
+      "answer": "Waiver requests can be submitted to the municipal authority, but approval depends on specific guidelines.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000191",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "Can the module integrate with our existing systems?",
+      "answer": "Yes, the UPYOG Property Tax Module is designed to integrate with municipal systems such as GIS mapping, e-Governance tools, and financial management systems.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000192",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "How do I generate reports on property tax collections?",
+      "answer": "The admin panel offers reporting tools where you can filter data by time, zone, property type, and payment status to generate customized reports.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000193",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "What training is provided for using the platform?",
+      "answer": "UPYOG offers on demand training sessions, user manuals, to help ULB officials understand and operate the platform effectively.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000194",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "How do I handle technical issues with the platform?",
+      "answer": "For technical issues, contact the UPYOG technical support team using the helpdesk feature in the admin dashboard or call the support helpline.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000195",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "What is the role of GIS mapping in the property tax module?",
+      "answer": "GIS mapping helps in identifying properties, assessing their boundaries, and linking them to tax records, ensuring accurate assessments and reducing discrepancies.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000196",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "What documents are required for property tax registration?",
+      "answer": "The following documents are generally required for property tax registration:\nProperty ownership proof (Sale Deed, Title Deed, or Allotment Letter)\nProperty ID (if already registered)\nGovernment-issued ID proof (Aadhaar Card, PAN Card, or Voter ID)\nRecent property tax receipts (if applicable)\nUtility bills (electricity/water) as address proof\nApproved building plan or occupancy certificate (if applicable)",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000197",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "Can I register my property without a sale deed?",
+      "answer": "A sale deed or any valid ownership document is typically mandatory. In case of missing documents, contact your Urban Local Body (ULB) for alternative procedures.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000198",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "Do I need to submit all documents online?",
+      "answer": "Yes, if registering online, you will need to upload scanned copies of the required documents on the UPYOG Property Tax Module. Ensure the files meet the size and format requirements.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000199",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "What document formats are accepted for online submission?",
+      "answer": "Generally, the portal accepts documents in PDF, JPEG, or PNG formats. Verify specific requirements on the UPYOG platform.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000200",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "What should I do if I don’t have all the required documents?",
+      "answer": "If you lack certain documents, contact your ULB office for guidance. They may assist with conditional registration or advise on obtaining missing documents.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000201",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "Do I need to submit a No Objection Certificate (NOC)?",
+      "answer": "An NOC may be required if the property is jointly owned, inherited, or under dispute. Check with your ULB for specific cases.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000202",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "Is an Aadhaar Card mandatory for property tax registration?",
+      "answer": "Aadhaar Card is often required as a primary ID proof, but alternative IDs like PAN Card or Voter ID may also be accepted.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000203",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "What additional documents are needed for commercial properties?",
+      "answer": "For commercial properties, you may need to provide:\nTrade license\nLease agreement (if applicable)\nGST registration certificate (if applicable)",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000204",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "Do I need to provide utility bill receipts?",
+      "answer": "Utility bills (electricity or water) may be required as proof of address during property tax registration.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000205",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "What is the procedure to verify the documents submitted by citizens?",
+      "answer": "ULB officials will cross-check uploaded documents with municipal records, verify ownership details, and ensure compliance with local laws.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000206",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "How do we handle cases where ownership documents are unavailable?",
+      "answer": "In such cases, ULBs may request alternative proofs like court orders, inheritance certificates, or affidavits. Conditional registration can also be provided.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000207",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "Are physical document submissions still required after online registration?",
+      "answer": "In most cases, online submissions are sufficient. However, ULBs may require physical verification for specific properties or cases under review.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000208",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "What are the common errors citizens make while uploading documents?",
+      "answer": "Common errors include incomplete uploads, unclear scans, incorrect file formats, or mismatched names on documents. Officials should guide citizens on rectifying these errors.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000209",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "What steps should officials take if fraudulent documents are detected?",
+      "answer": "If fraudulent documents are identified, escalate the matter to higher authorities, issue a show-cause notice to the applicant, and follow legal protocols.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000210",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "What documents are required for mutation (ownership transfer)?",
+      "answer": "For mutation, the following documents are typically required:\nDeath certificate (in case of inheritance)\nWill or succession certificate\nSale deed or transfer deed\nNOC from co-owners (if applicable)",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000211",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "What is the role of GIS data in document verification?",
+      "answer": "GIS data helps ULBs verify property boundaries, dimensions, and location details, ensuring alignment with submitted documents.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000212",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "What should be done if documents submitted don’t match municipal records?",
+      "answer": "Contact the applicant for clarification and request updated documents. If discrepancies persist, initiate a property survey or field inspection.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000213",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "What is Water Sewerage Connection?",
+      "answer": "The Water & Sewerage Connection Management module offers a consolidated platform for managing new and existing water and sewerage connections. The module eliminates the need for manual processing and streamlines the key water or sewerage management functions for operational efficiency. Water & Sewerage (W&S) Connection Management module enables automated processing of new connection requests, generating water bills, and facilitating online payment of bills.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000214",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "Who is required to pay water and sewerage connection ?",
+      "answer": "water and sewerage connection must be paid by the owner of the property, whether residential, commercial, or industrial.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000215",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "What is Key Feature(W&S Connection Management module enables citizens to ) of Water and sewerage Connection ?",
+      "answer": "1. Apply for new sewerage or water connections.\n2.Check the application Status.\n3. Upload documents required for processing new connections\n4.Pay water or sewerage connection charges and bills using an online payment gateway.\n5.Receive SMS alerts on application status, bills generated, payment due date, and payment receipt confirmation.\n6. Download water or sewerage connection approval letter, payment receipts, and bills online\n7.View the connection details.\n8. Apply for disconnection",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000216",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "What is  the step of Water and Sewerage Connection Management  for citizen ?",
+      "answer": "1.Registration, Login and Creation of User Profile.\n2. Applying for a new Water/Sewerage connection\n3.Searching for a Connection.\n4. Modifications to a Connection\n5.Entering meter reading of metered connections\n6.Generate Demand.\n7.Payment collection and Receipts.\n8.Closure of water connection",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000217",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "What are the accepted payment methods for Water and Sewerage Connection ?",
+      "answer": "Most portals accept credit/debit cards, net banking, UPI, and mobile wallets.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000218",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "How to get new Water and Sewerage Connection ?",
+      "answer": "As per depends upon statae.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000219",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "Whome to apply?",
+      "answer": "Citizen/ Concern department",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000220",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "When will be the sanction order isuues?",
+      "answer": "Dpartment ( Municipal coorporation / PHE department )",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000221",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "When will be the connection given ?",
+      "answer": "Sanction Order will be issued within 7 days from the date of registration of application.Connection will be given within 30 days from the date of registration. As per the states and UTs Provision.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000222",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "How sanction orders are Intimated ?",
+      "answer": "Via email , SMS",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000223",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "How is the Fee Calculated?",
+      "answer": "The fess calculation as per the instruction by the Municipal and concern department.Application fees to be prescribed which must be reasonable.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000224",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "How do I check my outstanding water and sewerage tax dues?",
+      "answer": "Log in to the Portal, enter your  ID, and view your payment history and pending dues.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000225",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "Can I get a receipt for my Water and Sewerage tax online?",
+      "answer": "Yes, the system generates an e-receipt after successful payment, which can be downloaded or printed.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000226",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "Advance payment availabe ?",
+      "answer": "Yes Advance payment features availble in the portal.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000227",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "What is the UPYOG ?",
+      "answer": "Urban Platform for DeliverY of Online Governance  (UPYOG)",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000228",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "What is process of Bill Amedment ?",
+      "answer": "Search Amendment \n• Create a new Amendment for W&S\n • Inbox screen for bill-amendment",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000229",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "How to track the connection ?",
+      "answer": "The citizen tracks the application status using the mobile number or registration number.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000230",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "What is the F&A Module on UPYOG?",
+      "answer": "The Finance and Accounting (F&A) Module on UPYOG is a comprehensive digital platform designed to streamline financial and accounting operations for Urban Local Bodies (ULBs). It helps in managing budgets, processing payments, generating financial reports, and ensuring compliance with municipal accounting standards.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000231",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "How can the chatbot assist me?",
+      "answer": "The chatbot provides quick assistance in navigating the F&A module. It can help with: \n- Understanding module features \n- Resolving common queries \n- Accessing user manuals or guides \n- Troubleshooting technical issues.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000232",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "What languages does the chatbot support?",
+      "answer": "Currently, the chatbot supports [list languages here]. More languages may be added based on user feedback.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000233",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "How do I access the F&A module?",
+      "answer": "You can access the F&A module via the UPYOG platform using your ULB-provided credentials. If you do not have access, contact your municipal IT administrator.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000234",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "What should I do if I forget my password?",
+      "answer": "Use the 'Forgot Password' option on the login page. Follow the steps to reset your password using your registered email or mobile number.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000235",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "Can the chatbot reset my password?",
+      "answer": "No, the chatbot cannot reset passwords for security reasons. It can guide you through the password reset process.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000236",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "What are the main features of the F&A module?",
+      "answer": "The key features include: \n- Budget Preparation and Approval \n- Real-time Expenditure Tracking \n- Payroll Management \n- Vendor Payments \n- Generation of Financial Reports.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000237",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "How can I generate a financial report?",
+      "answer": "You can generate reports by navigating to the 'Reports' section in the module. Select the type of report, input the required filters, and click 'Generate.' The chatbot can guide you step-by-step if needed.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000238",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "Can the chatbot provide financial advice or recommendations?",
+      "answer": "No, the chatbot does not provide financial advice. It assists with operational and technical queries related to the module.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000239",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "What should I do if a feature is not working?",
+      "answer": "First, ensure you have the correct permissions to access the feature. If the issue persists, the chatbot can guide you through basic troubleshooting or connect you to technical support.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000240",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "How do I report a bug?",
+      "answer": "You can report bugs directly through the 'Feedback' section of the module or by informing the chatbot, which will log your issue and provide a ticket number for follow-up.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000241",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "How can I process a vendor payment?",
+      "answer": "Navigate to the 'Payments' section, select 'Vendor Payments,' fill in the required details, and submit for approval. The chatbot can provide detailed guidance.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000242",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "What should I do if a payment fails?",
+      "answer": "Check the entered details and the current account balance. If the problem persists, the chatbot can assist with common issues or direct you to customer support.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000243",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "Can I view past transactions?",
+      "answer": "Yes, go to the 'Transaction History' section. Use filters to search for specific transactions. The chatbot can help locate specific entries.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000244",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "Is my financial data secure?",
+      "answer": "Yes, the F&A module employs robust security measures, including encryption and role-based access control, to ensure data safety.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000245",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "Can the chatbot access my financial data?",
+      "answer": "No, the chatbot only interacts with the data you provide during the session and cannot access sensitive financial information directly.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000246",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "What if my issue is not resolved by the chatbot?",
+      "answer": "If the chatbot cannot resolve your issue, it will escalate your query to the relevant support team and provide you with a ticket number for tracking.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000247",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "How can I provide feedback on the chatbot?",
+      "answer": "You can provide feedback by selecting the 'Feedback' option in the chatbot menu or through the UPYOG platform’s feedback section.",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000248",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "Need more help?",
+      "answer": "Contact the UPYOG F&A Support Team at [support email/phone number].",
+      "active": true
+    },
+    {
+      "code": "UpyogFAQ.csv_00000249",
+      "source": "UpyogFAQ.csv",
+      "module": "",
+      "question": "What is the F&A Module on UPYOG?",
+      "answer": "The Finance and Accounting (F&A) Module on UPYOG is a comprehensive digital platform designed to streamline financial and accounting operations for Urban Local Bodies (ULBs). It helps in managing budgets, processing payments, generating financial reports, and ensuring compliance with municipal accounting standards.",
+      "active": true
+    }
+  ]
+}
