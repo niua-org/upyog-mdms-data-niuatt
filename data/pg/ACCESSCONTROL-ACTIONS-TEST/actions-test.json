@@ -31887,6 +31887,17 @@
       "serviceCode": "tp-services",
       "code": "null",
       "path": ""
+    },
+    {
+      "id": 4852,
+      "name": "Detail Search Chb",
+      "url": "/chb-services/booking/v1/_detailsearch",
+      "displayName": "Detail Search Community Hall",
+      "orderNumber": 6,
+      "enabled": false,
+      "serviceCode": "chb-services",
+      "code": "null",
+      "path": ""
     }
   ]
 }
