@@ -3,7 +3,6 @@
   "moduleName": "VoiceBot",
   "frs_smart_faq": [
     {
-      "code": "frs_smart_faq.csv_00000001",
       "source": "frs_smart_faq.csv",
       "module": "Asset Management",
       "question": "TAB question",
@@ -11,7 +10,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000002",
       "source": "frs_smart_faq.csv",
       "module": "Asset Management",
       "question": "What are the consequences of not following the structured multi-level verification and approval workflow for asset-related data and supporting documents?",
@@ -19,7 +17,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000003",
       "source": "frs_smart_faq.csv",
       "module": "Asset Management",
       "question": "TAB question",
@@ -27,7 +24,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000004",
       "source": "frs_smart_faq.csv",
       "module": "Asset Management",
       "question": "What are the conditions for an asset to be recorded in the system after being approved?",
@@ -35,7 +31,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000005",
       "source": "frs_smart_faq.csv",
       "module": "Asset Management",
       "question": "TAB question",
@@ -43,7 +38,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000006",
       "source": "frs_smart_faq.csv",
       "module": "Asset Management",
       "question": "What is the expected timeframe for automated depreciation calculations to be performed and updated in the system?",
@@ -51,7 +45,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000007",
       "source": "frs_smart_faq.csv",
       "module": "Asset Management",
       "question": "TAB question",
@@ -59,7 +52,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000008",
       "source": "frs_smart_faq.csv",
       "module": "Asset Management",
       "question": "What are the key processes facilitated by the system for asset management?",
@@ -67,7 +59,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000009",
       "source": "frs_smart_faq.csv",
       "module": "Asset Management",
       "question": "TAB question",
@@ -75,7 +66,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000010",
       "source": "frs_smart_faq.csv",
       "module": "Asset Management",
       "question": "What happens when an asset is returned to the system, and how is it handled?",
@@ -83,7 +73,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000011",
       "source": "frs_smart_faq.csv",
       "module": "Asset Management",
       "question": "TAB question",
@@ -91,7 +80,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000012",
       "source": "frs_smart_faq.csv",
       "module": "Asset Management",
       "question": "How does the system ensure data accuracy, transparency, and accountability through a structured multi-level verification and approval workflow?",
@@ -99,7 +87,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000013",
       "source": "frs_smart_faq.csv",
       "module": "Asset Management",
       "question": "TAB question",
@@ -107,7 +94,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000014",
       "source": "frs_smart_faq.csv",
       "module": "Asset Management",
       "question": "What types of supporting documents are required for asset creation and submission?",
@@ -115,7 +101,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000015",
       "source": "frs_smart_faq.csv",
       "module": "Asset Management",
       "question": "TAB question",
@@ -123,7 +108,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000016",
       "source": "frs_smart_faq.csv",
       "module": "Asset Management",
       "question": "What is the purpose of QR code integration in the system for asset tracking?",
@@ -131,7 +115,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000017",
       "source": "frs_smart_faq.csv",
       "module": "Asset Management",
       "question": "TAB question",
@@ -139,7 +122,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000018",
       "source": "frs_smart_faq.csv",
       "module": "Asset Management",
       "question": "What is the expected timeframe for automated depreciation tracking to be performed and updated in the system?",
@@ -147,7 +129,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000019",
       "source": "frs_smart_faq.csv",
       "module": "Asset Management",
       "question": "TAB question",
@@ -155,7 +136,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000020",
       "source": "frs_smart_faq.csv",
       "module": "Asset Management",
       "question": "How does the system support efficient asset utilization and ownership tracking across departments and employees?",
@@ -163,7 +143,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000021",
       "source": "frs_smart_faq.csv",
       "module": "Asset Management",
       "question": "TAB question",
@@ -171,7 +150,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000022",
       "source": "frs_smart_faq.csv",
       "module": "Asset Management",
       "question": "What happens when an asset is disposed of, and how is it handled?",
@@ -179,7 +157,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000023",
       "source": "frs_smart_faq.csv",
       "module": "Asset Management",
       "question": "TAB question",
@@ -187,7 +164,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000024",
       "source": "frs_smart_faq.csv",
       "module": "Asset Management",
       "question": "How does the system enable data-driven decision-making through dashboards, reports, and analytics?",
@@ -195,7 +171,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000025",
       "source": "frs_smart_faq.csv",
       "module": "Asset Management",
       "question": "TAB question",
@@ -203,7 +178,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000026",
       "source": "frs_smart_faq.csv",
       "module": "Asset Management",
       "question": "What are the conditions for an asset to be created and recorded in the system?",
@@ -211,7 +185,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000027",
       "source": "frs_smart_faq.csv",
       "module": "Asset Management",
       "question": "TAB question",
@@ -219,7 +192,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000028",
       "source": "frs_smart_faq.csv",
       "module": "Asset Management",
       "question": "What types of supporting documents are required for asset upload and management?",
@@ -227,7 +199,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000029",
       "source": "frs_smart_faq.csv",
       "module": "Asset Management",
       "question": "TAB question",
@@ -235,7 +206,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000030",
       "source": "frs_smart_faq.csv",
       "module": "Asset Management",
       "question": "What are the conditions for an asset to be assigned to an employee or department?",
@@ -243,7 +213,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000031",
       "source": "frs_smart_faq.csv",
       "module": "Asset Management",
       "question": "TAB question",
@@ -251,7 +220,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000032",
       "source": "frs_smart_faq.csv",
       "module": "Asset Management",
       "question": "What are the steps involved in the three-level workflow for asset creation and submission?",
@@ -259,7 +227,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000033",
       "source": "frs_smart_faq.csv",
       "module": "Asset Management",
       "question": "TAB question",
@@ -267,7 +234,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000034",
       "source": "frs_smart_faq.csv",
       "module": "Asset Management",
       "question": "What are the conditions for an asset to be approved and activated in the system?",
@@ -275,7 +241,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000035",
       "source": "frs_smart_faq.csv",
       "module": "Asset Management",
       "question": "TAB question",
@@ -283,7 +248,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000036",
       "source": "frs_smart_faq.csv",
       "module": "Asset Management",
       "question": "What are the conditions for an asset to be verified and scrutinized by the verifier?",
@@ -291,7 +255,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000037",
       "source": "frs_smart_faq.csv",
       "module": "Asset Management",
       "question": "TAB question",
@@ -299,7 +262,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000038",
       "source": "frs_smart_faq.csv",
       "module": "Asset Management",
       "question": "What are the conditions for an asset to be approved by the approver?",
@@ -307,7 +269,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000039",
       "source": "frs_smart_faq.csv",
       "module": "Asset Management",
       "question": "TAB question",
@@ -315,7 +276,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000040",
       "source": "frs_smart_faq.csv",
       "module": "Asset Management",
       "question": "What are the conditions for an asset to be assigned to an employee or department after approval?",
@@ -323,7 +283,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000041",
       "source": "frs_smart_faq.csv",
       "module": "Pet Registration",
       "question": "Can I register/login using mobile number/OTP or credentials?",
@@ -331,7 +290,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000042",
       "source": "frs_smart_faq.csv",
       "module": "Pet Registration",
       "question": "What is the process for creating a new pet registration application?",
@@ -339,7 +297,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000043",
       "source": "frs_smart_faq.csv",
       "module": "Pet Registration",
       "question": "What information do I need to provide for my pet's registration?",
@@ -347,7 +304,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000044",
       "source": "frs_smart_faq.csv",
       "module": "Pet Registration",
       "question": "How do I update my owner information for the pet registration?",
@@ -355,7 +311,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000045",
       "source": "frs_smart_faq.csv",
       "module": "Pet Registration",
       "question": "What documents do I need to upload for the pet registration?",
@@ -363,7 +318,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000046",
       "source": "frs_smart_faq.csv",
       "module": "Pet Registration",
       "question": "What happens if I submit the application with incomplete information?",
@@ -371,7 +325,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000047",
       "source": "frs_smart_faq.csv",
       "module": "Pet Registration",
       "question": "How do I check the status of my pet registration application?",
@@ -379,7 +332,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000048",
       "source": "frs_smart_faq.csv",
       "module": "Pet Registration",
       "question": "Will I receive notifications when my application status changes?",
@@ -387,7 +339,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000049",
       "source": "frs_smart_faq.csv",
       "module": "Pet Registration",
       "question": "When can I make the payment for the pet registration?",
@@ -395,7 +346,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000050",
       "source": "frs_smart_faq.csv",
       "module": "Pet Registration",
       "question": "How do I obtain a receipt for my payment?",
@@ -403,7 +353,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000051",
       "source": "frs_smart_faq.csv",
       "module": "Pet Registration",
       "question": "How do I obtain the Pet Registration Certificate?",
@@ -411,7 +360,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000052",
       "source": "frs_smart_faq.csv",
       "module": "Pet Registration",
       "question": "What if I need to make changes to my application after submission?",
@@ -419,7 +367,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000053",
       "source": "frs_smart_faq.csv",
       "module": "Pet Registration",
       "question": "How do I renew my pet's registration?",
@@ -427,7 +374,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000054",
       "source": "frs_smart_faq.csv",
       "module": "Pet Registration",
       "question": "How do counter employees access the system?",
@@ -435,7 +381,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000055",
       "source": "frs_smart_faq.csv",
       "module": "Pet Registration",
       "question": "Who can create a pet registration application on behalf of a citizen?",
@@ -443,7 +388,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000056",
       "source": "frs_smart_faq.csv",
       "module": "Pet Registration",
       "question": "What information do counter employees need to enter for the pet registration?",
@@ -451,7 +395,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000057",
       "source": "frs_smart_faq.csv",
       "module": "Pet Registration",
       "question": "What happens to documents submitted physically by the citizen?",
@@ -459,7 +402,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000058",
       "source": "frs_smart_faq.csv",
       "module": "Pet Registration",
       "question": "Who can submit the application on behalf of the citizen?",
@@ -467,7 +409,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000059",
       "source": "frs_smart_faq.csv",
       "module": "Pet Registration",
       "question": "Who is responsible for collecting and recording payment?",
@@ -475,7 +416,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000060",
       "source": "frs_smart_faq.csv",
       "module": "Pet Registration",
       "question": "Who generates the receipt for the citizen?",
@@ -483,7 +423,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000061",
       "source": "frs_smart_faq.csv",
       "module": "Pet Registration",
       "question": "Can I still submit the application if I don't have all the required documents?",
@@ -491,7 +430,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000062",
       "source": "frs_smart_faq.csv",
       "module": "Pet Registration",
       "question": "What happens if I enter an invalid phone number?",
@@ -499,7 +437,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000063",
       "source": "frs_smart_faq.csv",
       "module": "Pet Registration",
       "question": "How long does it take to process the pet registration application?",
@@ -507,7 +444,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000064",
       "source": "frs_smart_faq.csv",
       "module": "Pet Registration",
       "question": "What is the step-by-step process for creating a new pet registration application?",
@@ -515,7 +451,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000065",
       "source": "frs_smart_faq.csv",
       "module": "Pet Registration",
       "question": "What if I need to register a pet that is not a typical household pet?",
@@ -523,7 +458,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000066",
       "source": "frs_smart_faq.csv",
       "module": "Pet Registration",
       "question": "How does the system determine the status of my application?",
@@ -531,7 +465,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000067",
       "source": "frs_smart_faq.csv",
       "module": "Pet Registration",
       "question": "What documents do I need to provide for the pet registration?",
@@ -539,7 +472,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000068",
       "source": "frs_smart_faq.csv",
       "module": "Water Tanker Citizen Request Service",
       "question": "What types of data are included in the reports generated by the Water Tanker Citizen Request Service?",
@@ -547,7 +479,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000069",
       "source": "frs_smart_faq.csv",
       "module": "Water Tanker Citizen Request Service",
       "question": "What is the minimum role required for a user to view the status of a water tanker request?",
@@ -555,7 +486,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000070",
       "source": "frs_smart_faq.csv",
       "module": "Water Tanker Citizen Request Service",
       "question": "What is the approval hierarchy for a water tanker request submitted by a citizen?",
@@ -563,7 +493,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000071",
       "source": "frs_smart_faq.csv",
       "module": "Water Tanker Citizen Request Service",
       "question": "What are the possible states that a water tanker request can be in during the configurable workflow?",
@@ -571,7 +500,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000072",
       "source": "frs_smart_faq.csv",
       "module": "Water Tanker Citizen Request Service",
       "question": "What is the frequency of reminder notifications sent to citizens for unpaid or partially paid fees?",
@@ -579,7 +507,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000073",
       "source": "frs_smart_faq.csv",
       "module": "Tree Pruning Citizen Request Service",
       "question": "TAB What are the reasons for rejecting a tree pruning citizen request?",
@@ -587,7 +514,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000074",
       "source": "frs_smart_faq.csv",
       "module": "Tree Pruning Citizen Request Service",
       "question": "TAB What is the minimum information required for a valid tree pruning request?",
@@ -595,7 +521,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000075",
       "source": "frs_smart_faq.csv",
       "module": "Tree Pruning Citizen Request Service",
       "question": "TAB What is the expected response time for tree pruning citizen requests?",
@@ -603,7 +528,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000076",
       "source": "frs_smart_faq.csv",
       "module": "Tree Pruning Citizen Request Service",
       "question": "TAB What is the role-based workflow for municipal staff handling tree pruning requests?",
@@ -611,7 +535,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000077",
       "source": "frs_smart_faq.csv",
       "module": "Tree Pruning Citizen Request Service",
       "question": "TAB What happens if a citizen submits a request for a tree that is not within the urban area?",
@@ -619,7 +542,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000078",
       "source": "frs_smart_faq.csv",
       "module": "Tree Pruning Citizen Request Service",
       "question": "TAB How does the system compare the priority of tree pruning requests?",
@@ -627,7 +549,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000079",
       "source": "frs_smart_faq.csv",
       "module": "Tree Pruning Citizen Request Service",
       "question": "TAB What types of supporting documents can citizens upload with their tree pruning requests?",
@@ -635,7 +556,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000080",
       "source": "frs_smart_faq.csv",
       "module": "Tree Pruning Citizen Request Service",
       "question": "TAB Under what circumstances will a tree pruning request be rejected due to obstruction?",
@@ -643,7 +563,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000081",
       "source": "frs_smart_faq.csv",
       "module": "Tree Pruning Citizen Request Service",
       "question": "TAB What is the purpose of capturing location details with a description of the issue in a tree pruning request?",
@@ -651,7 +570,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000082",
       "source": "frs_smart_faq.csv",
       "module": "Tree Pruning Citizen Request Service",
       "question": "TAB What is the expected time frame for completing a tree pruning request?",
@@ -659,7 +577,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000083",
       "source": "frs_smart_faq.csv",
       "module": "Tree Pruning Citizen Request Service",
       "question": "TAB How does the system ensure transparency in service delivery for tree pruning requests?",
@@ -667,7 +584,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000084",
       "source": "frs_smart_faq.csv",
       "module": "Tree Pruning Citizen Request Service",
       "question": "TAB What happens if a citizen submits a request for a tree that is already scheduled for pruning?",
@@ -675,7 +591,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000085",
       "source": "frs_smart_faq.csv",
       "module": "Tree Pruning Citizen Request Service",
       "question": "TAB How does the system prioritize tree pruning requests?",
@@ -683,7 +598,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000086",
       "source": "frs_smart_faq.csv",
       "module": "Tree Pruning Citizen Request Service",
       "question": "TAB Can citizens upload multiple images with their tree pruning requests?",
@@ -691,7 +605,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000087",
       "source": "frs_smart_faq.csv",
       "module": "Tree Pruning Citizen Request Service",
       "question": "TAB Under what circumstances will a tree pruning request be rejected due to lack of supporting evidence?",
@@ -699,7 +612,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000088",
       "source": "frs_smart_faq.csv",
       "module": "Tree Pruning Citizen Request Service",
       "question": "TAB What is the purpose of the \"My Applications\" feature for tree pruning requests?",
@@ -707,7 +619,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000089",
       "source": "frs_smart_faq.csv",
       "module": "Tree Pruning Citizen Request Service",
       "question": "TAB What is the expected response time for notifications on tree pruning request status updates?",
@@ -715,7 +626,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000090",
       "source": "frs_smart_faq.csv",
       "module": "Tree Pruning Citizen Request Service",
       "question": "TAB How does the system maintain records for monitoring, reporting, and audit purposes?",
@@ -723,7 +633,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000091",
       "source": "frs_smart_faq.csv",
       "module": "Tree Pruning Citizen Request Service",
       "question": "TAB What happens if a citizen submits a request for a tree that is not hazardous or obstructive?",
@@ -731,7 +640,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000092",
       "source": "frs_smart_faq.csv",
       "module": "Tree Pruning Citizen Request Service",
       "question": "TAB How does the system ensure efficient coordination between citizens and field staff for tree pruning requests?",
@@ -739,7 +647,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000093",
       "source": "frs_smart_faq.csv",
       "module": "Tree Pruning Citizen Request Service",
       "question": "TAB Can citizens upload documents in addition to images with their tree pruning requests?",
@@ -747,7 +654,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000094",
       "source": "frs_smart_faq.csv",
       "module": "Tree Pruning Citizen Request Service",
       "question": "TAB Under what circumstances will a tree pruning request be rejected due to lack of location details?",
@@ -755,7 +661,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000095",
       "source": "frs_smart_faq.csv",
       "module": "Tree Pruning Citizen Request Service",
       "question": "TAB What is the purpose of the role-based workflow for municipal staff handling tree pruning requests?",
@@ -763,7 +668,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000096",
       "source": "frs_smart_faq.csv",
       "module": "Tree Pruning Citizen Request Service",
       "question": "TAB What is the expected time frame for updating the status of a tree pruning request?",
@@ -771,7 +675,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000097",
       "source": "frs_smart_faq.csv",
       "module": "Tree Pruning Citizen Request Service",
       "question": "TAB How does the system ensure that tree pruning requests are handled in a structured and efficient manner?",
@@ -779,7 +682,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000098",
       "source": "frs_smart_faq.csv",
       "module": "Tree Pruning Citizen Request Service",
       "question": "TAB What happens if a citizen submits a request for a tree that is outside of the urban area, but is adjacent to the urban area?",
@@ -787,7 +689,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000099",
       "source": "frs_smart_faq.csv",
       "module": "Tree Pruning Citizen Request Service",
       "question": "TAB How does the system compare the priority of tree pruning requests in terms of infrastructure safety?",
@@ -795,7 +696,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000100",
       "source": "frs_smart_faq.csv",
       "module": "Tree Pruning Citizen Request Service",
       "question": "TAB Can citizens upload images or documents with their tree pruning requests?",
@@ -803,7 +703,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000101",
       "source": "frs_smart_faq.csv",
       "module": "Tree Pruning Citizen Request Service",
       "question": "TAB Under what circumstances will a tree pruning request be rejected due to lack of description of the issue?",
@@ -811,7 +710,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000102",
       "source": "frs_smart_faq.csv",
       "module": "Tree Pruning Citizen Request Service",
       "question": "TAB What is the purpose of the \"Assignment of requests to field teams\" feature for tree pruning requests?",
@@ -819,7 +717,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000103",
       "source": "frs_smart_faq.csv",
       "module": "Tree Pruning Citizen Request Service",
       "question": "TAB What is the expected response time for tree pruning requests in terms of public safety?",
@@ -827,7 +724,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000104",
       "source": "frs_smart_faq.csv",
       "module": "Tree Pruning Citizen Request Service",
       "question": "TAB How does the system ensure that tree pruning requests are completed in a timely manner?",
@@ -835,7 +731,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000105",
       "source": "frs_smart_faq.csv",
       "module": "Tree Pruning Citizen Request Service",
       "question": "TAB What happens if a citizen submits a request for a tree that is already being pruned by another team?",
@@ -843,7 +738,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000106",
       "source": "frs_smart_faq.csv",
       "module": "Tree Pruning Citizen Request Service",
       "question": "TAB How does the system compare the priority of tree pruning requests in terms of urban greenery maintenance?",
@@ -851,7 +745,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000107",
       "source": "frs_smart_faq.csv",
       "module": "Tree Pruning Citizen Request Service",
       "question": "TAB Can citizens upload images or documents with their tree pruning requests in addition to location details?",
@@ -859,7 +752,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000108",
       "source": "frs_smart_faq.csv",
       "module": "Tree Pruning Citizen Request Service",
       "question": "TAB Under what circumstances will a tree pruning request be rejected due to lack of online submission?",
@@ -867,7 +759,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000109",
       "source": "frs_smart_faq.csv",
       "module": "Tree Pruning Citizen Request Service",
       "question": "TAB What is the purpose of the \"Real-time request tracking via 'My Applications'\" feature for tree pruning requests?",
@@ -875,7 +766,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000110",
       "source": "frs_smart_faq.csv",
       "module": "Tree Pruning Citizen Request Service",
       "question": "TAB What is the expected response time for tree pruning requests in terms of infrastructure safety?",
@@ -883,7 +773,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000111",
       "source": "frs_smart_faq.csv",
       "module": "Tree Pruning Citizen Request Service",
       "question": "TAB How does the system ensure that tree pruning requests are handled in a structured and efficient manner in terms of infrastructure safety?",
@@ -891,7 +780,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000112",
       "source": "frs_smart_faq.csv",
       "module": "Tree Pruning Citizen Request Service",
       "question": "TAB What happens if a citizen submits a request for a tree that is not hazardous or obstructive, but is still in need of pruning?",
@@ -899,7 +787,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000113",
       "source": "frs_smart_faq.csv",
       "module": "Tree Pruning Citizen Request Service",
       "question": "TAB How does the system compare the priority of tree pruning requests in terms of public safety?",
@@ -907,7 +794,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000114",
       "source": "frs_smart_faq.csv",
       "module": "Tree Pruning Citizen Request Service",
       "question": "TAB Can citizens upload images or documents with their tree pruning requests in addition to location details and description of the issue?",
@@ -915,7 +801,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000115",
       "source": "frs_smart_faq.csv",
       "module": "Tree Pruning Citizen Request Service",
       "question": "TAB Under what circumstances will a tree pruning request be rejected due to lack of role-based workflow for municipal staff?",
@@ -923,7 +808,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000116",
       "source": "frs_smart_faq.csv",
       "module": "Tree Pruning Citizen Request Service",
       "question": "TAB What is the purpose of the \"Assignment of requests to field teams\" feature for tree pruning requests in terms of infrastructure safety?",
@@ -931,7 +815,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000117",
       "source": "frs_smart_faq.csv",
       "module": "Tree Pruning Citizen Request Service",
       "question": "TAB What is the expected response time for tree pruning requests in terms of urban greenery maintenance?",
@@ -939,7 +822,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000118",
       "source": "frs_smart_faq.csv",
       "module": "Tree Pruning Citizen Request Service",
       "question": "TAB How does the system ensure that tree pruning requests are completed in a timely manner in terms of urban greenery maintenance?",
@@ -947,7 +829,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000119",
       "source": "frs_smart_faq.csv",
       "module": "Tree Pruning Citizen Request Service",
       "question": "TAB What happens if a citizen submits a request for a tree that is already scheduled for pruning, but the pruning is not yet complete?",
@@ -955,7 +836,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000120",
       "source": "frs_smart_faq.csv",
       "module": "Street Vendors Management",
       "question": "question",
@@ -963,7 +843,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000121",
       "source": "frs_smart_faq.csv",
       "module": "Street Vendors Management",
       "question": "What triggers a reminder notification for a street vendor's application?",
@@ -971,7 +850,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000122",
       "source": "frs_smart_faq.csv",
       "module": "Desludging Service",
       "question": "What are the conditions for a desludging service application to be considered valid?",
@@ -979,7 +857,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000123",
       "source": "frs_smart_faq.csv",
       "module": "Desludging Service",
       "question": "What is the purpose of digitizing the desludging service lifecycle?",
@@ -987,7 +864,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000124",
       "source": "frs_smart_faq.csv",
       "module": "Desludging Service",
       "question": "What are the safety protocols for the collection, transportation, and disposal of faecal sludge?",
@@ -995,7 +871,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000125",
       "source": "frs_smart_faq.csv",
       "module": "Desludging Service",
       "question": "What features should a seamless, transparent, and user-friendly interface for citizens and Urban Local Bodies (ULBs) include?",
@@ -1003,7 +878,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000126",
       "source": "frs_smart_faq.csv",
       "module": "Desludging Service",
       "question": "What metrics should be tracked for efficient monitoring, tracking, and reporting of desludging operations?",
@@ -1011,7 +885,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000127",
       "source": "frs_smart_faq.csv",
       "module": "Desludging Service",
       "question": "What are the environmental and health benefits of proper waste management through the desludging service?",
@@ -1019,7 +892,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000128",
       "source": "frs_smart_faq.csv",
       "module": "Desludging Service",
       "question": "What is the purpose of reducing manual intervention and enhancing accountability via role-based workflows?",
@@ -1027,7 +899,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000129",
       "source": "frs_smart_faq.csv",
       "module": "Desludging Service",
       "question": "What data should be available for data-driven decision-making through dashboards and analytics?",
@@ -1035,7 +906,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000130",
       "source": "frs_smart_faq.csv",
       "module": "Desludging Service",
       "question": "What is the purpose of enabling urban-rural convergence for desludging services?",
@@ -1043,7 +913,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000131",
       "source": "frs_smart_faq.csv",
       "module": "Desludging Service",
       "question": "What are the conditions for approval and rejection of desludging service applications?",
@@ -1051,7 +920,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000132",
       "source": "frs_smart_faq.csv",
       "module": "Desludging Service",
       "question": "What information should be configured for employees, desludging operators, city boundary details, users, user role, department designations, and city details?",
@@ -1059,7 +927,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000133",
       "source": "frs_smart_faq.csv",
       "module": "Desludging Service",
       "question": "What types of notifications should be sent to citizens and ULBs?",
@@ -1067,7 +934,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000134",
       "source": "frs_smart_faq.csv",
       "module": "Desludging Service",
       "question": "What are the options for submitting desludging service applications?",
@@ -1075,7 +941,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000135",
       "source": "frs_smart_faq.csv",
       "module": "Desludging Service",
       "question": "What is the process for scheduling desludging operations?",
@@ -1083,7 +948,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000136",
       "source": "frs_smart_faq.csv",
       "module": "Desludging Service",
       "question": "What is the purpose of updating the vehicle entry in the FSTP/STP plant?",
@@ -1091,7 +955,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000137",
       "source": "frs_smart_faq.csv",
       "module": "Desludging Service",
       "question": "What metrics should be tracked for reporting and dashboards?",
@@ -1099,7 +962,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000138",
       "source": "frs_smart_faq.csv",
       "module": "Desludging Service",
       "question": "What are the functional requirements for the desludging service module?",
@@ -1107,7 +969,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000139",
       "source": "frs_smart_faq.csv",
       "module": "Desludging Service",
       "question": "What are the list of functionalities for the desludging service module?",
@@ -1115,7 +976,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000140",
       "source": "frs_smart_faq.csv",
       "module": "Desludging Service",
       "question": "What is the provision for citizens to make desludging requests online?",
@@ -1123,7 +983,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000141",
       "source": "frs_smart_faq.csv",
       "module": "Desludging Service",
       "question": "What is the provision for States/UTs/Cities to enter data using a data entry form at the backend?",
@@ -1131,7 +990,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000142",
       "source": "frs_smart_faq.csv",
       "module": "Desludging Service",
       "question": "What are the language options available for first-time registration via the web portal?",
@@ -1139,7 +997,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000143",
       "source": "frs_smart_faq.csv",
       "module": "Desludging Service",
       "question": "What is the login method for citizens and counter employees via the web portal?",
@@ -1147,7 +1004,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000144",
       "source": "frs_smart_faq.csv",
       "module": "Desludging Service",
       "question": "How do different levels of employees access the system?",
@@ -1155,7 +1011,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000145",
       "source": "frs_smart_faq.csv",
       "module": "Desludging Service",
       "question": "What information is available on a citizen's or counter employee's personalized profile?",
@@ -1163,7 +1018,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000146",
       "source": "frs_smart_faq.csv",
       "module": "Desludging Service",
       "question": "Who can apply for desludging services?",
@@ -1171,7 +1025,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000147",
       "source": "frs_smart_faq.csv",
       "module": "Desludging Service",
       "question": "Is a property ID required to apply for desludging services?",
@@ -1179,7 +1032,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000148",
       "source": "frs_smart_faq.csv",
       "module": "Desludging Service",
       "question": "How are property types mapped in the system?",
@@ -1187,7 +1039,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000149",
       "source": "frs_smart_faq.csv",
       "module": "Desludging Service",
       "question": "How are property sub-types mapped in the system?",
@@ -1195,7 +1046,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000150",
       "source": "frs_smart_faq.csv",
       "module": "Desludging Service",
       "question": "How is property location pinned in the system?",
@@ -1203,7 +1053,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000151",
       "source": "frs_smart_faq.csv",
       "module": "Desludging Service",
       "question": "How are pincodes mapped in the system?",
@@ -1211,7 +1060,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000152",
       "source": "frs_smart_faq.csv",
       "module": "Desludging Service",
       "question": "What information can be provided for property address?",
@@ -1219,7 +1067,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000153",
       "source": "frs_smart_faq.csv",
       "module": "Desludging Service",
       "question": "How are slum areas mapped in the system?",
@@ -1227,7 +1074,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000154",
       "source": "frs_smart_faq.csv",
       "module": "Desludging Service",
       "question": "What information is required for property location?",
@@ -1235,7 +1081,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000155",
       "source": "frs_smart_faq.csv",
       "module": "Desludging Service",
       "question": "What information can be provided as a landmark?",
@@ -1243,7 +1088,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000156",
       "source": "frs_smart_faq.csv",
       "module": "Desludging Service",
       "question": "What information is required for road width?",
@@ -1251,7 +1095,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000157",
       "source": "frs_smart_faq.csv",
       "module": "Desludging Service",
       "question": "What information is required for distance from the road?",
@@ -1259,7 +1102,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000158",
       "source": "frs_smart_faq.csv",
       "module": "Desludging Service",
       "question": "What types of pits can be chosen?",
@@ -1267,7 +1109,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000159",
       "source": "frs_smart_faq.csv",
       "module": "Desludging Service",
       "question": "What type of documentation is required for pit photos?",
@@ -1275,7 +1116,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000160",
       "source": "frs_smart_faq.csv",
       "module": "Desludging Service",
       "question": "What payment options are available for desludging services?",
@@ -1283,7 +1123,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000161",
       "source": "frs_smart_faq.csv",
       "module": "Desludging Service",
       "question": "Who can edit application details before submitting the application?",
@@ -1291,7 +1130,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000162",
       "source": "frs_smart_faq.csv",
       "module": "Desludging Service",
       "question": "What triggers the generation of an acknowledgement form in the Desludging Service module?",
@@ -1299,7 +1137,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000163",
       "source": "frs_smart_faq.csv",
       "module": "Desludging Service",
       "question": "Who is responsible for collecting payment for the Desludging Service when it is paid by cheque, cash, or demand draft?",
@@ -1307,7 +1144,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000164",
       "source": "frs_smart_faq.csv",
       "module": "Desludging Service",
       "question": "Who is responsible for collecting payment for the Desludging Service when it is paid online, via net banking, debit card, or credit card?",
@@ -1315,7 +1151,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000165",
       "source": "frs_smart_faq.csv",
       "module": "Desludging Service",
       "question": "How can a citizen download receipts for payments made in the Desludging Service?",
@@ -1323,7 +1158,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000166",
       "source": "frs_smart_faq.csv",
       "module": "Desludging Service",
       "question": "How can a citizen track the status of their application in the Desludging Service?",
@@ -1331,7 +1165,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000167",
       "source": "frs_smart_faq.csv",
       "module": "Desludging Service",
       "question": "Who can view the application timeline, including the status and comments, in the Desludging Service?",
@@ -1339,7 +1172,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000168",
       "source": "frs_smart_faq.csv",
       "module": "Desludging Service",
       "question": "What type of notification is available in the Desludging Service?",
@@ -1347,7 +1179,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000169",
       "source": "frs_smart_faq.csv",
       "module": "Desludging Service",
       "question": "What type of notification is sent to citizens in the Desludging Service?",
@@ -1355,7 +1186,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000170",
       "source": "frs_smart_faq.csv",
       "module": "Desludging Service",
       "question": "How are rates configured for the Desludging Service in different ULBs and villages (GPs)?",
@@ -1363,7 +1193,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000171",
       "source": "frs_smart_faq.csv",
       "module": "Desludging Service",
       "question": "How are charges and calculations configured for the Desludging Service at the state level?",
@@ -1371,7 +1200,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000172",
       "source": "frs_smart_faq.csv",
       "module": "Desludging Service",
       "question": "What types of data are configured at the central level in the Desludging Service?",
@@ -1379,7 +1207,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000173",
       "source": "frs_smart_faq.csv",
       "module": "Desludging Service",
       "question": "How is the verification and approval flow configured in the Desludging Service?",
@@ -1387,7 +1214,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000174",
       "source": "frs_smart_faq.csv",
       "module": "Desludging Service",
       "question": "How are employees registered in the Desludging Service?",
@@ -1395,7 +1221,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000175",
       "source": "frs_smart_faq.csv",
       "module": "Desludging Service",
       "question": "How are PSSOs registered in the Desludging Service?",
@@ -1403,7 +1228,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000176",
       "source": "frs_smart_faq.csv",
       "module": "Desludging Service",
       "question": "How are Municipal Owned Equipment (MOE) registered in the Desludging Service?",
@@ -1411,7 +1235,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000177",
       "source": "frs_smart_faq.csv",
       "module": "Desludging Service",
       "question": "How are vehicles registered in the Desludging Service?",
@@ -1419,7 +1242,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000178",
       "source": "frs_smart_faq.csv",
       "module": "Desludging Service",
       "question": "How are drivers registered in the Desludging Service?",
@@ -1427,7 +1249,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000179",
       "source": "frs_smart_faq.csv",
       "module": "Desludging Service",
       "question": "What measures are taken to protect sensitive data in the Desludging Service?",
@@ -1435,7 +1256,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000180",
       "source": "frs_smart_faq.csv",
       "module": "Desludging Service",
       "question": "What changes can be made to a document in the Desludging Service?",
@@ -1443,7 +1263,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000181",
       "source": "frs_smart_faq.csv",
       "module": "Desludging Service",
       "question": "Who can assign a PSSO in the Desludging Service?",
@@ -1451,7 +1270,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000182",
       "source": "frs_smart_faq.csv",
       "module": "Desludging Service",
       "question": "What are the conditions under which a PSSO approval is required for a desludging request?",
@@ -1459,7 +1277,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000183",
       "source": "frs_smart_faq.csv",
       "module": "Desludging Service",
       "question": "What is the responsibility of the PSSO in the vehicle assignment process?",
@@ -1467,7 +1284,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000184",
       "source": "frs_smart_faq.csv",
       "module": "Desludging Service",
       "question": "What is the role of the PSSO in updating trip schedules for desludging requests?",
@@ -1475,7 +1291,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000185",
       "source": "frs_smart_faq.csv",
       "module": "Desludging Service",
       "question": "What are the circumstances under which a PSSO can be reassigned to another PSSO?",
@@ -1483,7 +1298,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000186",
       "source": "frs_smart_faq.csv",
       "module": "Desludging Service",
       "question": "What is the authority of the PSSO in updating and rescheduling trips for desludging requests?",
@@ -1491,7 +1305,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000187",
       "source": "frs_smart_faq.csv",
       "module": "Desludging Service",
       "question": "What information must be recorded by the plant operator in the vehicle log entry?",
@@ -1499,7 +1312,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000188",
       "source": "frs_smart_faq.csv",
       "module": "Desludging Service",
       "question": "What is the purpose of mapping FSTP/STP with ULBs or villages?",
@@ -1507,7 +1319,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000189",
       "source": "frs_smart_faq.csv",
       "module": "Desludging Service",
       "question": "What metrics are used to measure the performance of the desludging service on the dashboard?",
@@ -1515,7 +1326,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000190",
       "source": "frs_smart_faq.csv",
       "module": "Desludging Service",
       "question": "What type of reports are available for the desludging service?",
@@ -1523,7 +1333,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000191",
       "source": "frs_smart_faq.csv",
       "module": "Desludging Service",
       "question": "What is the purpose of adding a QR code feature to the desludging service?",
@@ -1531,7 +1340,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000192",
       "source": "frs_smart_faq.csv",
       "module": "NMAM - Compliant Municipal Finance and Accounting",
       "question": "validation_rule",
@@ -1539,7 +1347,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000193",
       "source": "frs_smart_faq.csv",
       "module": "NMAM - Compliant Municipal Finance and Accounting",
       "question": "validation_rule",
@@ -1547,7 +1354,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000194",
       "source": "frs_smart_faq.csv",
       "module": "NMAM - Compliant Municipal Finance and Accounting",
       "question": "validation_rule",
@@ -1555,7 +1361,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000195",
       "source": "frs_smart_faq.csv",
       "module": "NMAM - Compliant Municipal Finance and Accounting",
       "question": "validation_rule",
@@ -1563,7 +1368,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000196",
       "source": "frs_smart_faq.csv",
       "module": "NMAM - Compliant Municipal Finance and Accounting",
       "question": "validation_rule",
@@ -1571,7 +1375,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000197",
       "source": "frs_smart_faq.csv",
       "module": "NMAM - Compliant Municipal Finance and Accounting",
       "question": "validation_rule",
@@ -1579,7 +1382,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000198",
       "source": "frs_smart_faq.csv",
       "module": "NMAM - Compliant Municipal Finance and Accounting",
       "question": "validation_rule",
@@ -1587,7 +1389,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000199",
       "source": "frs_smart_faq.csv",
       "module": "NMAM - Compliant Municipal Finance and Accounting",
       "question": "validation_rule",
@@ -1595,7 +1396,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000200",
       "source": "frs_smart_faq.csv",
       "module": "NMAM - Compliant Municipal Finance and Accounting",
       "question": "validation_rule",
@@ -1603,7 +1403,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000201",
       "source": "frs_smart_faq.csv",
       "module": "NMAM - Compliant Municipal Finance and Accounting",
       "question": "validation_rule",
@@ -1611,7 +1410,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000202",
       "source": "frs_smart_faq.csv",
       "module": "NMAM - Compliant Municipal Finance and Accounting",
       "question": "validation_rule",
@@ -1619,7 +1417,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000203",
       "source": "frs_smart_faq.csv",
       "module": "NMAM - Compliant Municipal Finance and Accounting",
       "question": "validation_rule",
@@ -1627,7 +1424,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000204",
       "source": "frs_smart_faq.csv",
       "module": "NMAM - Compliant Municipal Finance and Accounting",
       "question": "validation_rule",
@@ -1635,7 +1431,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000205",
       "source": "frs_smart_faq.csv",
       "module": "NMAM - Compliant Municipal Finance and Accounting",
       "question": "validation_rule",
@@ -1643,7 +1438,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000206",
       "source": "frs_smart_faq.csv",
       "module": "NMAM - Compliant Municipal Finance and Accounting",
       "question": "validation_rule",
@@ -1651,7 +1445,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000207",
       "source": "frs_smart_faq.csv",
       "module": "NMAM - Compliant Municipal Finance and Accounting",
       "question": "validation_rule",
@@ -1659,7 +1452,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000208",
       "source": "frs_smart_faq.csv",
       "module": "NMAM - Compliant Municipal Finance and Accounting",
       "question": "validation_rule",
@@ -1667,7 +1459,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000209",
       "source": "frs_smart_faq.csv",
       "module": "NMAM - Compliant Municipal Finance and Accounting",
       "question": "validation_rule",
@@ -1675,7 +1466,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000210",
       "source": "frs_smart_faq.csv",
       "module": "NMAM - Compliant Municipal Finance and Accounting",
       "question": "validation_rule",
@@ -1683,7 +1473,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000211",
       "source": "frs_smart_faq.csv",
       "module": "E-Waste Management",
       "question": "validation_rule",
@@ -1691,7 +1480,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000212",
       "source": "frs_smart_faq.csv",
       "module": "E-Waste Management",
       "question": "process",
@@ -1699,7 +1487,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000213",
       "source": "frs_smart_faq.csv",
       "module": "E-Waste Management",
       "question": "document_requirement",
@@ -1707,7 +1494,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000214",
       "source": "frs_smart_faq.csv",
       "module": "E-Waste Management",
       "question": "comparison",
@@ -1715,7 +1501,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000215",
       "source": "frs_smart_faq.csv",
       "module": "E-Waste Management",
       "question": "process",
@@ -1723,7 +1508,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000216",
       "source": "frs_smart_faq.csv",
       "module": "E-Waste Management",
       "question": "document_requirement",
@@ -1731,7 +1515,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000217",
       "source": "frs_smart_faq.csv",
       "module": "E-Waste Management",
       "question": "process",
@@ -1739,7 +1522,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000218",
       "source": "frs_smart_faq.csv",
       "module": "E-Waste Management",
       "question": "document_requirement",
@@ -1747,7 +1529,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000219",
       "source": "frs_smart_faq.csv",
       "module": "E-Waste Management",
       "question": "document_requirement",
@@ -1755,7 +1536,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000220",
       "source": "frs_smart_faq.csv",
       "module": "E-Waste Management",
       "question": "document_requirement",
@@ -1763,7 +1543,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000221",
       "source": "frs_smart_faq.csv",
       "module": "E-Waste Management",
       "question": "document_requirement",
@@ -1771,7 +1550,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000222",
       "source": "frs_smart_faq.csv",
       "module": "E-Waste Management",
       "question": "document_requirement",
@@ -1779,7 +1557,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000223",
       "source": "frs_smart_faq.csv",
       "module": "E-Waste Management",
       "question": "process",
@@ -1787,7 +1564,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000224",
       "source": "frs_smart_faq.csv",
       "module": "E-Waste Management",
       "question": "process",
@@ -1795,7 +1571,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000225",
       "source": "frs_smart_faq.csv",
       "module": "E-Waste Management",
       "question": "document_requirement",
@@ -1803,7 +1578,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000226",
       "source": "frs_smart_faq.csv",
       "module": "E-Waste Management",
       "question": "process",
@@ -1811,7 +1585,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000227",
       "source": "frs_smart_faq.csv",
       "module": "E-Waste Management",
       "question": "process",
@@ -1819,7 +1592,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000228",
       "source": "frs_smart_faq.csv",
       "module": "E-Waste Management",
       "question": "document_requirement",
@@ -1827,7 +1599,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000229",
       "source": "frs_smart_faq.csv",
       "module": "E-Waste Management",
       "question": "document_requirement",
@@ -1835,7 +1606,6 @@
       "active": true
     },
     {
-      "code": "frs_smart_faq.csv_00000230",
       "source": "frs_smart_faq.csv",
       "module": "E-Waste Management",
       "question": "document_requirement",

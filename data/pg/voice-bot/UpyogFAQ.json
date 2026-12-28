@@ -3,7 +3,6 @@
   "moduleName": "VoiceBot",
   "UpyogFAQ": [
     {
-      "code": "UpyogFAQ.csv_00000001",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "Who is your developer?",
@@ -11,7 +10,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000002",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "What is the UPYOG platform?",
@@ -19,7 +17,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000003",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "What services are available on the UPYOG platform?",
@@ -27,7 +24,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000004",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "How can a state adopt UPYOG?",
@@ -35,7 +31,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000005",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "Who manages the UPYOG program?",
@@ -43,7 +38,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000006",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "How does UPYOG support transparency?",
@@ -51,7 +45,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000007",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "Is there a way to access UPYOG data for research?",
@@ -59,7 +52,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000008",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "What technologies does UPYOG use?",
@@ -67,7 +59,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000009",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "How does UPYOG help with property tax collection?",
@@ -75,7 +66,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000010",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "Can UPYOG handle grievance redressal?",
@@ -83,7 +73,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000011",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "Is UPYOG accessible on mobile devices?",
@@ -91,7 +80,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000012",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "What is the role of ULBs in UPYOG?",
@@ -99,7 +87,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000013",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "How does UPYOG improve citizen experience?",
@@ -107,7 +94,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000014",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "Does UPYOG support multiple languages?",
@@ -115,7 +101,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000015",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "How does UPYOG handle data privacy?",
@@ -123,7 +108,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000016",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "How can a citizen pay their property tax on UPYOG?",
@@ -131,7 +115,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000017",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "Can UPYOG integrate with existing state systems?",
@@ -139,7 +122,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000018",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "What kind of reports can be generated from UPYOG?",
@@ -147,7 +129,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000019",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "How does UPYOG assist in water and sewerage management?",
@@ -155,7 +136,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000020",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "What is the purpose of the National Urban Digital Mission?",
@@ -163,7 +143,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000021",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "How can urban local bodies monitor service efficiency with UPYOG?",
@@ -171,7 +150,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000022",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "Does UPYOG offer training for ULB officials?",
@@ -179,7 +157,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000023",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "Can citizens track the status of their applications on UPYOG?",
@@ -187,7 +164,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000024",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "How does UPYOG contribute to India's Smart Cities Mission?",
@@ -195,7 +171,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000025",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "Is UPYOG a free platform?",
@@ -203,7 +178,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000026",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "What is the role of NIUA in UPYOG?",
@@ -211,7 +185,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000027",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "Does UPYOG provide insights on revenue collection?",
@@ -219,7 +192,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000028",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "How are issues like water bill discrepancies handled on UPYOG?",
@@ -227,7 +199,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000029",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "Can UPYOG help in identifying service gaps?",
@@ -235,7 +206,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000030",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "How often is UPYOG data updated?",
@@ -243,7 +213,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000031",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "How can UPYOG support urban policy-making?",
@@ -251,7 +220,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000032",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "What are the benefits of UPYOG for small towns?",
@@ -259,7 +227,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000033",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "Does UPYOG work offline?",
@@ -267,7 +234,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000034",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "Can private organizations access UPYOG?",
@@ -275,7 +241,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000035",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "How secure is UPYOG?",
@@ -283,7 +248,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000036",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "Can I register a new business on UPYOG?",
@@ -291,7 +255,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000037",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "Is there a helpline for UPYOG?",
@@ -299,7 +262,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000038",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "How does UPYOG ensure timely service delivery?",
@@ -307,7 +269,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000039",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "Can UPYOG be customized for different states?",
@@ -315,7 +276,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000040",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "What type of citizen feedback is collected on UPYOG?",
@@ -323,7 +283,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000041",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "Does UPYOG support digital payments?",
@@ -331,7 +290,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000042",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "Can UPYOG track urban planning metrics?",
@@ -339,7 +297,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000043",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "How are complaints managed on UPYOG?",
@@ -347,7 +304,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000044",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "What is the user base of UPYOG?",
@@ -355,7 +311,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000045",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "How does UPYOG ensure fair billing?",
@@ -363,7 +318,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000046",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "Hi",
@@ -371,7 +325,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000047",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "Hello",
@@ -379,7 +332,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000048",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "How to apply & pay Fire NOC?",
@@ -387,7 +339,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000049",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "How do I pay my property tax?",
@@ -395,7 +346,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000050",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "My property details have changed. How do I make these changes online? Do I need to submit documents while making changes to my existing property details?",
@@ -403,7 +353,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000051",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "Can I apply for a mutation of my registered property?",
@@ -411,7 +360,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000052",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "What is the difference between Property Unique ID and Old Property ID?",
@@ -419,7 +367,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000053",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "How many MoU Signed with States/UTS",
@@ -427,7 +374,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000054",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "Number of modules in UPYOG",
@@ -435,7 +381,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000055",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "How many ULBs are engaged",
@@ -443,7 +388,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000056",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "How can I apply for water connection?",
@@ -451,7 +395,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000057",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "Can I apply for water and sewerage services on UPYOG?",
@@ -459,7 +402,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000058",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "What is a Trade License?",
@@ -467,7 +409,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000059",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "Why do I need a Trade License?",
@@ -475,7 +416,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000060",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "What is the purpose of an Online Citizen Service Delivery Portal for Trade Licenses?",
@@ -483,7 +423,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000061",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "How can I apply for a Trade License through the portal?",
@@ -491,7 +430,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000062",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "What documents are required for a Trade License application?",
@@ -499,7 +437,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000063",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "Can I track the status of my application online?",
@@ -507,7 +444,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000064",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "How can I renew my Trade License?",
@@ -515,7 +451,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000065",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "Can I update my Trade License details?",
@@ -523,7 +458,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000066",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "How can I pay the application/renewal fee?",
@@ -531,7 +465,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000067",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "Are there penalties for late payments?",
@@ -539,7 +472,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000068",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "What should I do if my application is rejected?",
@@ -547,7 +479,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000069",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "Who can I contact for assistance with the portal?",
@@ -555,7 +486,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000070",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "Is a Trade License transferable?",
@@ -563,7 +493,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000071",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "What are the consequences of operating without a Trade License?",
@@ -571,7 +500,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000072",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "What is BPA?",
@@ -579,7 +507,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000073",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "What is eDCR Scrutiny?",
@@ -587,7 +514,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000074",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "What does the online submission process involve?",
@@ -595,7 +521,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000075",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "What is document scrutiny?",
@@ -603,7 +528,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000076",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "What is a field inspection report?",
@@ -611,7 +535,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000077",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "How do I pay fees and generate permits online?",
@@ -619,7 +542,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000078",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "How can I track the status of my application?",
@@ -627,7 +549,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000079",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "What are configurable workflows?",
@@ -635,7 +556,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000080",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "How is the building plan approval fee calculated?",
@@ -643,7 +563,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000081",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "What happens if my application is sent back or rejected?",
@@ -651,7 +570,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000082",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "What is the role of the NOC department in the BPA process?",
@@ -659,7 +577,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000083",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "Who are Citizens in the BPA module?",
@@ -667,7 +584,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000084",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "How can a citizen register new stakeholders?",
@@ -675,7 +591,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000085",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "What is the process to view the application status?",
@@ -683,7 +598,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000086",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "How can a citizen request edits or approve applications?",
@@ -691,7 +605,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000087",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "How can a citizen make a payment/ Steps to make a payment",
@@ -699,7 +612,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000088",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "What roles do stakeholders play in the BPA module?",
@@ -707,7 +619,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000089",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "How do stakeholders submit for UPYOG-DCR Scrutiny?",
@@ -715,7 +626,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000090",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "How do stakeholders apply for building permits for new construction?",
@@ -723,7 +633,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000091",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "What happens if an application is rejected during scrutiny?",
@@ -731,7 +640,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000092",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "How do stakeholders apply for an occupancy certificate for new construction?",
@@ -739,7 +647,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000093",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "What documents are required for the building plan permit?",
@@ -747,7 +654,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000094",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "How do I enter the eDCR Scrutiny Number?",
@@ -755,7 +661,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000095",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "What if I don't have the Holding Number and Land Registration Details?",
@@ -763,7 +668,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000096",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "What location details are required?",
@@ -771,7 +675,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000097",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "What owner details need to be entered?",
@@ -779,7 +682,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000098",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "Which documents need to be uploaded?",
@@ -787,7 +689,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000099",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "How do I enter NOC details?",
@@ -795,7 +696,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000100",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "What should I do before submitting the application?",
@@ -803,7 +703,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000101",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "What happens after submitting the application to the citizen?",
@@ -811,7 +710,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000102",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "How do I track the status of my application?",
@@ -819,7 +717,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000103",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "What is the role of a Document Verifier (DV)?",
@@ -827,7 +724,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000104",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "What actions can a DV take?",
@@ -835,7 +731,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000105",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "How does a DV send an application back to the citizen?",
@@ -843,7 +738,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000106",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "How does a DV reject an application?",
@@ -851,7 +745,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000107",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "How can applications be revoked?",
@@ -859,7 +752,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000108",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "How does a DV verify and forward an application?",
@@ -867,7 +759,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000109",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "What is the role of a Field Inspector (FI)?",
@@ -875,7 +766,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000110",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "What actions can a FI take?",
@@ -883,7 +773,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000111",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "How does a FI prepare an inspection report?",
@@ -891,7 +780,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000112",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "How does a FI reject an application?",
@@ -899,7 +787,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000113",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "How does a FI forward an application?",
@@ -907,7 +794,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000114",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "What is the role of a NOC Verifier?",
@@ -915,7 +801,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000115",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "What actions can a NOC Verifier take on an application?",
@@ -923,7 +808,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000116",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "How does a NOC Verifier send an application back to a citizen?",
@@ -931,7 +815,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000117",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "What happens if the NOC documents do not meet the requirements?",
@@ -939,7 +822,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000118",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "Can the NOC Verifier upload documents on behalf of the NOC issuing authority?",
@@ -947,7 +829,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000119",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "What is the next step after the NOC Verifier forwards the application?",
@@ -955,7 +836,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000120",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "What should a NOC Verifier do if they need to search for a specific application?",
@@ -963,7 +843,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000121",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "How does a NOC Verifier forward an application?",
@@ -971,7 +850,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000122",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "What is the role of a BPA Approver?",
@@ -979,7 +857,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000123",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "How does a BPA Approver Approve/Reject an application?",
@@ -987,7 +864,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000124",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "What is desludging service/faecal sludge management (FSM)",
@@ -995,7 +871,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000125",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "Why is desludging necessary?",
@@ -1003,7 +878,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000126",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "What is the sanitation value chain?",
@@ -1011,7 +885,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000127",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "How often should septic tanks be desludged?",
@@ -1019,7 +892,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000128",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "Who should be responsible for desludging services?",
@@ -1027,7 +899,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000129",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "What are the signs that a septic tank needs to be desludged?",
@@ -1035,7 +906,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000130",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "How can I find a reliable desludging service provider?",
@@ -1043,7 +913,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000131",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "What is the cost of desludging services?",
@@ -1051,7 +920,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000132",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "What happens to the sludge after it's removed?",
@@ -1059,7 +927,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000133",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "Are there any government subsidies or schemes for desludging services?",
@@ -1067,7 +934,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000134",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "What precautions should be taken during and after desludging?",
@@ -1075,7 +941,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000135",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "How do I track my desludging request?",
@@ -1083,7 +948,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000136",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "Can I schedule a desludging service in advance?",
@@ -1091,7 +955,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000137",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "Is there a rebate for slum properties?",
@@ -1099,7 +962,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000138",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "How can I provide feedback on the service?",
@@ -1107,7 +969,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000139",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "What is property tax?",
@@ -1115,7 +976,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000140",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "Who is required to pay property tax?",
@@ -1123,7 +983,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000141",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "Why is property tax important?",
@@ -1131,7 +990,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000142",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "How is property tax calculated?",
@@ -1139,7 +997,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000143",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "When is property tax due?",
@@ -1147,7 +1004,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000144",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "What is the UPYOG Property Tax Module?",
@@ -1155,7 +1011,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000145",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "What should I do if my property details are incorrect?",
@@ -1163,7 +1018,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000146",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "What if I do not have access to the internet to pay property tax?",
@@ -1171,7 +1025,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000147",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "How do I register a new property for tax purposes?",
@@ -1179,7 +1032,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000148",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "Who do I contact for property tax-related issues?",
@@ -1187,7 +1039,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000149",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "What details are required to pay property tax online?",
@@ -1195,7 +1046,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000150",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "What are the accepted payment methods for property tax?",
@@ -1203,7 +1053,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000151",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "How do I check my outstanding property tax dues?",
@@ -1211,7 +1060,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000152",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "Can I get a receipt for my property tax payment online?",
@@ -1219,7 +1067,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000153",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "What should I do if the online payment fails?",
@@ -1227,7 +1074,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000154",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "How can I reset my Property Tax Module account password?",
@@ -1235,7 +1081,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000155",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "How do I report technical issues on the portal?",
@@ -1243,7 +1088,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000156",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "How is my property assessed for tax purposes?",
@@ -1251,7 +1095,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000157",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "What should I do if I disagree with my property tax assessment?",
@@ -1259,7 +1102,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000158",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "Can I update my property details online?",
@@ -1267,7 +1109,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000159",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "Are there any rebates or discounts on property tax?",
@@ -1275,7 +1116,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000160",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "What happens if I fail to pay property tax on time?",
@@ -1283,7 +1123,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000161",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "What is a Property Identification Number (PID)?",
@@ -1291,7 +1130,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000162",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "How do I register a new property in the tax system?",
@@ -1299,7 +1137,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000163",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "What is the role of NIUA in property tax digitization?",
@@ -1307,7 +1144,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000164",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "Can I pay property tax for multiple properties online?",
@@ -1315,7 +1151,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000165",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "Where can I find support for property tax-related queries?",
@@ -1323,7 +1158,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000166",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "What is the role of NIUA in property tax management?",
@@ -1331,7 +1165,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000167",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "How can I access historical property tax records?",
@@ -1339,7 +1172,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000168",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "Can I transfer my property tax account to another municipality?",
@@ -1347,7 +1179,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000169",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "What should I do if I cannot find my property in the online system?",
@@ -1355,7 +1186,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000170",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "What is the grievance redressal mechanism for property tax disputes?",
@@ -1363,7 +1193,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000171",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "How do I register for property tax for the first time?",
@@ -1371,7 +1200,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000172",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "What documents are required for property tax registration?",
@@ -1379,7 +1207,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000173",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "Can tenants pay property tax on behalf of property owners?",
@@ -1387,7 +1214,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000174",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "How do I update my ownership details if I’ve purchased a new property?",
@@ -1395,7 +1221,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000175",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "What should I do if my property details are incorrect in the system?",
@@ -1403,7 +1228,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000176",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "What is the deadline for paying property tax in my area?",
@@ -1411,7 +1235,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000177",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "Can I pay property tax in installments?",
@@ -1419,7 +1242,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000178",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "What are the consequences of non-payment of property tax?",
@@ -1427,7 +1249,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000179",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "How can I apply for a tax clearance certificate?",
@@ -1435,7 +1256,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000180",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "Can I pay property tax offline?",
@@ -1443,7 +1263,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000181",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "How is the annual rental value or unit area value determined?",
@@ -1451,7 +1270,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000182",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "Can I view the tax rate chart for my area?",
@@ -1459,7 +1277,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000183",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "What factors affect my property tax rate?",
@@ -1467,7 +1284,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000184",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "Does property usage (residential vs. commercial) affect tax rates?",
@@ -1475,7 +1291,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000185",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "Are vacant properties subject to property tax?",
@@ -1483,7 +1298,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000186",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "Who is eligible for property tax exemptions?",
@@ -1491,7 +1305,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000187",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "How do I apply for a property tax exemption?",
@@ -1499,7 +1312,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000188",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "What is the process for availing early payment discounts?",
@@ -1507,7 +1319,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000189",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "Are there rebates for environmentally friendly properties?",
@@ -1515,7 +1326,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000190",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "Can I get a waiver on penalties for late payment?",
@@ -1523,7 +1333,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000191",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "Can the module integrate with our existing systems?",
@@ -1531,7 +1340,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000192",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "How do I generate reports on property tax collections?",
@@ -1539,7 +1347,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000193",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "What training is provided for using the platform?",
@@ -1547,7 +1354,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000194",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "How do I handle technical issues with the platform?",
@@ -1555,7 +1361,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000195",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "What is the role of GIS mapping in the property tax module?",
@@ -1563,7 +1368,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000196",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "What documents are required for property tax registration?",
@@ -1571,7 +1375,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000197",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "Can I register my property without a sale deed?",
@@ -1579,7 +1382,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000198",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "Do I need to submit all documents online?",
@@ -1587,7 +1389,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000199",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "What document formats are accepted for online submission?",
@@ -1595,7 +1396,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000200",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "What should I do if I don’t have all the required documents?",
@@ -1603,7 +1403,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000201",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "Do I need to submit a No Objection Certificate (NOC)?",
@@ -1611,7 +1410,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000202",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "Is an Aadhaar Card mandatory for property tax registration?",
@@ -1619,7 +1417,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000203",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "What additional documents are needed for commercial properties?",
@@ -1627,7 +1424,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000204",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "Do I need to provide utility bill receipts?",
@@ -1635,7 +1431,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000205",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "What is the procedure to verify the documents submitted by citizens?",
@@ -1643,7 +1438,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000206",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "How do we handle cases where ownership documents are unavailable?",
@@ -1651,7 +1445,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000207",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "Are physical document submissions still required after online registration?",
@@ -1659,7 +1452,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000208",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "What are the common errors citizens make while uploading documents?",
@@ -1667,7 +1459,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000209",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "What steps should officials take if fraudulent documents are detected?",
@@ -1675,7 +1466,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000210",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "What documents are required for mutation (ownership transfer)?",
@@ -1683,7 +1473,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000211",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "What is the role of GIS data in document verification?",
@@ -1691,7 +1480,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000212",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "What should be done if documents submitted don’t match municipal records?",
@@ -1699,7 +1487,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000213",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "What is Water Sewerage Connection?",
@@ -1707,7 +1494,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000214",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "Who is required to pay water and sewerage connection ?",
@@ -1715,7 +1501,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000215",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "What is Key Feature(W&S Connection Management module enables citizens to ) of Water and sewerage Connection ?",
@@ -1723,7 +1508,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000216",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "What is  the step of Water and Sewerage Connection Management  for citizen ?",
@@ -1731,7 +1515,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000217",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "What are the accepted payment methods for Water and Sewerage Connection ?",
@@ -1739,7 +1522,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000218",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "How to get new Water and Sewerage Connection ?",
@@ -1747,7 +1529,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000219",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "Whome to apply?",
@@ -1755,7 +1536,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000220",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "When will be the sanction order isuues?",
@@ -1763,7 +1543,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000221",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "When will be the connection given ?",
@@ -1771,7 +1550,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000222",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "How sanction orders are Intimated ?",
@@ -1779,7 +1557,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000223",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "How is the Fee Calculated?",
@@ -1787,7 +1564,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000224",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "How do I check my outstanding water and sewerage tax dues?",
@@ -1795,7 +1571,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000225",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "Can I get a receipt for my Water and Sewerage tax online?",
@@ -1803,7 +1578,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000226",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "Advance payment availabe ?",
@@ -1811,7 +1585,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000227",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "What is the UPYOG ?",
@@ -1819,7 +1592,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000228",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "What is process of Bill Amedment ?",
@@ -1827,7 +1599,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000229",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "How to track the connection ?",
@@ -1835,7 +1606,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000230",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "What is the F&A Module on UPYOG?",
@@ -1843,7 +1613,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000231",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "How can the chatbot assist me?",
@@ -1851,7 +1620,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000232",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "What languages does the chatbot support?",
@@ -1859,7 +1627,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000233",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "How do I access the F&A module?",
@@ -1867,7 +1634,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000234",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "What should I do if I forget my password?",
@@ -1875,7 +1641,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000235",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "Can the chatbot reset my password?",
@@ -1883,7 +1648,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000236",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "What are the main features of the F&A module?",
@@ -1891,7 +1655,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000237",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "How can I generate a financial report?",
@@ -1899,7 +1662,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000238",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "Can the chatbot provide financial advice or recommendations?",
@@ -1907,7 +1669,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000239",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "What should I do if a feature is not working?",
@@ -1915,7 +1676,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000240",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "How do I report a bug?",
@@ -1923,7 +1683,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000241",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "How can I process a vendor payment?",
@@ -1931,7 +1690,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000242",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "What should I do if a payment fails?",
@@ -1939,7 +1697,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000243",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "Can I view past transactions?",
@@ -1947,7 +1704,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000244",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "Is my financial data secure?",
@@ -1955,7 +1711,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000245",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "Can the chatbot access my financial data?",
@@ -1963,7 +1718,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000246",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "What if my issue is not resolved by the chatbot?",
@@ -1971,7 +1725,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000247",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "How can I provide feedback on the chatbot?",
@@ -1979,7 +1732,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000248",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "Need more help?",
@@ -1987,7 +1739,6 @@
       "active": true
     },
     {
-      "code": "UpyogFAQ.csv_00000249",
       "source": "UpyogFAQ.csv",
       "module": "",
       "question": "What is the F&A Module on UPYOG?",
