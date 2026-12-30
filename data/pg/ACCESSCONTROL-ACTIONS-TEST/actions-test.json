@@ -31889,6 +31889,17 @@
       "path": ""
     },
     {
+      "id": 4849,
+      "name": "Detail Search CND application",
+      "url": "/cnd-service/v1/_detailsearch",
+      "displayName": "Detail Search CND application",
+      "orderNumber": 4,
+      "enabled": false,
+      "serviceCode": "cnd-service",
+      "code": "null",
+      "path": ""
+    },
+    {
       "id": 4851,
       "name": "Detail Search Tree Pruning application",
       "url": "/tp-services/tree-pruning/v1/_detailsearch",
@@ -31918,6 +31929,116 @@
       "orderNumber": 5,
       "enabled": false,
       "serviceCode": "estate-management",
+      "code": "null",
+      "path": ""
+    },
+    {
+      "id": 4854,
+      "name": "Upyog Voice Bot Stop",
+      "url": "/upyog-voice-bot/stop",
+      "displayName": "Upyog Voice Bot Stop",
+      "orderNumber": 1,
+      "enabled": false,
+      "serviceCode": "upyog-voice-bot",
+      "code": "null",
+      "path": ""
+    },
+    {
+      "id": 4855,
+      "name": "Upyog Voice Bot Stream",
+      "url": "/upyog-voice-bot/stream",
+      "displayName": "Upyog Voice Bot Stream",
+      "orderNumber": 1,
+      "enabled": false,
+      "serviceCode": "upyog-voice-bot",
+      "code": "null",
+      "path": ""
+    },
+    {
+      "id": 4856,
+      "name": "Upyog Voice Bot Voice",
+      "url": "/upyog-voice-bot/voice",
+      "displayName": "Upyog Voice Bot Voice",
+      "orderNumber": 1,
+      "enabled": false,
+      "serviceCode": "upyog-voice-bot",
+      "code": "null",
+      "path": ""
+    },
+    {
+      "id": 4857,
+      "name": "Upyog Voice Bot Assets",
+      "url": "/upyog-voice-bot/assets",
+      "displayName": "Upyog Voice Bot Assets",
+      "orderNumber": 1,
+      "enabled": false,
+      "serviceCode": "upyog-voice-bot",
+      "code": "null",
+      "path": ""
+    },
+    {
+      "id": 4858,
+      "name": "Upyog Voice Bot TTS",
+      "url": "/upyog-voice-bot/tts",
+      "displayName": "Upyog Voice Bot TTS",
+      "orderNumber": 1,
+      "enabled": false,
+      "serviceCode": "upyog-voice-bot",
+      "code": "null",
+      "path": ""
+    },
+    {
+      "id": 4859,
+      "name": "Upyog Voice Bot VAD",
+      "url": "/upyog-voice-bot/assets/vad",
+      "displayName": "Upyog Voice Bot VAD",
+      "orderNumber": 1,
+      "enabled": false,
+      "serviceCode": "upyog-voice-bot",
+      "code": "null",
+      "path": ""
+    },
+    {
+      "id": 4860,
+      "name": "Upyog Voice Bot transcribe_preroll",
+      "url": "/upyog-voice-bot/transcribe_preroll",
+      "displayName": "Upyog Voice Bot transcribe_preroll",
+      "orderNumber": 1,
+      "enabled": false,
+      "serviceCode": "upyog-voice-bot",
+      "code": "null",
+      "path": ""
+    },
+    {
+      "id": 4861,
+      "name": "Upyog Voice Bot ASR",
+      "url": "/upyog-voice-bot/asr",
+      "displayName": "Upyog Voice Bot ASR",
+      "orderNumber": 1,
+      "enabled": false,
+      "serviceCode": "upyog-voice-bot",
+      "code": "null",
+      "path": ""
+    },
+    {
+      "id": 4862,
+      "name": "Upyog Voice Bot Chat",
+      "url": "/upyog-voice-bot/chat",
+      "displayName": "Upyog Voice Bot Chat",
+      "orderNumber": 1,
+      "enabled": false,
+      "serviceCode": "upyog-voice-bot",
+      "code": "null",
+      "path": ""
+    },
+    {
+      "id": 4863,
+      "name": "Upyog Voice Bot base url",
+      "url": "/upyog-voice-bot",
+      "displayName": "Upyog Voice Bot base url",
+      "orderNumber": 1,
+      "enabled": false,
+      "serviceCode": "upyog-voice-bot",
       "code": "null",
       "path": ""
     }
